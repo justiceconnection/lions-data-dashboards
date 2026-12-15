@@ -34,8 +34,8 @@
      a silent prose edit impossible.
      PROSE_SHA covered `src` and never `v`, and GROUPS is empty, so for a while it
      covered no figure and no page copy at all.  */
-  var REVISED   = '2026-10-21';
-  var PROSE_SHA = '2cc0bbbb';   /* recomputed by that same check; there is no generator script */
+  var REVISED   = '2026-12-16';
+  var PROSE_SHA = 'd9acdd1b';   /* recomputed by that same check; there is no generator script */
   var COPY_SHA  = 'c0c5449e';   /* same check, over #doc-copy-html in reading-the-data.html */
 
   /* ── surfaces ─────────────────────────────────────────────────────────── */
@@ -55,9 +55,12 @@
   /* ── helpers ──────────────────────────────────────────────────────────── */
   function num(r, k) { var v = +r[k]; return isFinite(v) ? v : 0; }
   function edge(n) { var m = ''; rows(n).forEach(function (r) { if (r.ym > m) m = r.ym; }); return m; }
-  function lastFullFY(n) {            /* largest Y whose 30 Sep is at or before the edge */
+  /* largest Y whose 30 Sep is at or before the edge, capped at the DOJ report year
+     so the page compares like with like */
+  function lastFullFY(n) {
     var e = edge(n); if (!e) return null;
-    var y = +e.slice(0, 4); return (e.slice(5) >= '09') ? y : y - 1;
+    var y = +e.slice(0, 4); y = (e.slice(5) >= '09') ? y : y - 1;
+    return Math.min(y, DOJ_REPORT_FY);
   }
   function fyWin(y) { return [(y - 1) + '-10', y + '-09']; }
   function inWin(ym, w) { return !w || (ym >= w[0] && ym <= w[1]); }
@@ -69,6 +72,7 @@
      Every one carries the exact source string that must appear in the same entry. */
   var DOJ_FY25 = 'United States Attorneys’ Annual Statistical Report, Fiscal Year 2025, ' +
                  'Executive Office for United States Attorneys, retrieved 3 September 2026.';
+  var DOJ_REPORT_FY = 2025;   /* the fiscal year of the latest DOJ report quoted here */
   var DOJ_5YR  = 'Five editions of the United States Attorneys’ Annual Statistical Report, ' +
                  'fiscal years 2021 to 2025, Table 4, "United States Attorneys’ Offices’ Civil ' +
                  'Caseload", printed pages 17 to 19, each as of 30 September. All five retrieved ' +
@@ -77,12 +81,12 @@
                  'fiscal years 2009 to 2025, Table 5, "Civil Matters and Cases by Cause of Action", ' +
                  'each as of 30 September. Retrieved 3 and 28 September 2026.';
   var OURS_JUL = 'Measured on this site’s July 2026 data.';
-  var OURS_AUG = 'Measured on this site’s August 2026 data.';
+  var OURS_SEP = 'Measured on this site’s September 2026 data.';
 
   var QUOTED = {
     doj_3b_cases: { v: '63,954',  src: DOJ_FY25 },
     doj_3b_defs:  { v: '76,409',  src: DOJ_FY25 },
-    cl_fy_cases:  { v: '87,754', src: OURS_AUG },
+    cl_fy_cases:  { v: '87,988', src: OURS_SEP },
     decl_old_all: { v: '658,958', src: OURS_JUL },
     decl_old_fy:  { v: '25,855',  src: OURS_JUL },
     dev_lo:       { v: '2.9',     src: OURS_JUL },
@@ -93,11 +97,11 @@
     cl_mag_dc:    { v: '58,379',  src: OURS_JUL },
     doj_gap_lo:   { v: '3.5%',    src: DOJ_5YR },
     doj_gap_hi:   { v: '7.6%',    src: DOJ_5YR },
-    mag_excl:     { v: '23,307',    src: OURS_AUG },
-    mag_1325:     { v: '15,116',    src: OURS_AUG },
-    no_dc_n:      { v: '2,694,792', src: OURS_AUG },
-    no_dc_d:      { v: '4,474,131', src: OURS_AUG },
-    no_dc_pct:    { v: '60.2%',     src: OURS_AUG },
+    mag_excl:     { v: '23,449',    src: OURS_SEP },
+    mag_1325:     { v: '15,116',    src: OURS_SEP },
+    no_dc_n:      { v: '2,701,891', src: OURS_SEP },
+    no_dc_d:      { v: '4,487,400', src: OURS_SEP },
+    no_dc_pct:    { v: '60.2%',     src: OURS_SEP },
     /* the received-date entry, both halves quoted from ONE measurement: a rebuild
        moves a live denominator and not a quoted numerator, so they are never mixed */
     pend_imp_n:   { v: '225,697',   src: OURS_JUL },

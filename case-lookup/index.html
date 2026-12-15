@@ -330,7 +330,7 @@ body{
 </dialog>
 
 <script type="module">
-let duckdb; const BUILD='prod10';
+let duckdb; const BUILD='prod11';
 const SHARDS=['cases_a_m.parquet','cases_n_z.parquet'];
 const SRC="read_parquet(['cases_a_m.parquet','cases_n_z.parquet'])";
 const EXPORT_CAP=500000;
@@ -732,7 +732,7 @@ function setupNotes(){
 
    THE THREE RULES THAT ARE ARITHMETIC, NOT TASTE
    1. NO FIGURE IS HARD-CODED. Both sides are queried and the difference is
-      subtracted. The residual is 7 in FY2025, 0 in FY2024, 43 in FY2026-to-date
+      subtracted. The residual is 7 in FY2025, 0 in FY2024, 45 in FY2026
       and 30,328 all-time - a constant would be wrong in most windows a user can
       pick. Hard-coding one is exactly the error this rule exists to prevent.
    2. THE FAIL-SAFE RULE. The search result is NEVER gated on the cube. The
