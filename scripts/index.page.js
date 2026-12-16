@@ -422,7 +422,7 @@ for(const k of ['beforeInit','beforeDraw']){ const f=adminBands[k]; adminBands[k
 
 const TT={enabled:false,external:extTooltip};
 function renderChart(){
-  const idxs=visIdx(); const B=grainBuckets(SPINE,idxs,state.grain);
+  const {B,omit}=chartPeriods(visIdx(),[state.metric,...(state.ax2by==='metric'?state.ax2sel:[])]);
   const labels=grainLabels(B), ymAxis=B.map(b=>SPINE[b.idxs[0]]), pr=B.map(b=>b.partial?3.2:0), anyPartial=grainAnyPartial(B);
   const pct=isPct(state.metric);
   const left=buildSeries(leftItems(),'y');
@@ -449,11 +449,12 @@ function renderChart(){
   document.getElementById("legend").innerHTML=datasets.map(ds=>`<span class="lg"><span class="sw" style="background:${ds._col}"></span>${ds.label}</span>`).join("")
      + (anyR?'<span class="lg" style="color:var(--mut)">- dashed = right axis</span>':'')
      + (anyPartial?'<span class="lg" style="color:var(--mut)">* partial period (fewer months than the full period)</span>':'')
+     + omitChip(omit)
      + (PV.anyProv(flagsZone)?PV.legendChip(nZone,provDir):'');   // separate marker from "*" - two different facts
   document.getElementById("chartTitle").textContent=metricLabel(state.metric)+" - by "+(state.seriesBy==='category'?'program category':'district');
   if(typeof window==='undefined'||!window.Chart){ return; }
   const yfmt=pct?(v=>v+'%'):(v=>v.toLocaleString()); const y1fmt=rightPct?(v=>v+'%'):(v=>v.toLocaleString());
-  const cfg={type:'line',data:{labels,datasets,_ym:ymAxis,_prov:PV.anyProv(flagsZone)?flagsZone:null},
+  const cfg={type:'line',data:{labels,datasets,_ym:ymAxis,_omit:omit,_prov:PV.anyProv(flagsZone)?flagsZone:null},
     options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
       plugins:{legend:{display:false},tooltip:TT},
       scales:{x:{grid:{display:false,drawTicks:false},ticks:{color:'#6b6c68',font:{size:11},autoSkip:state.grain!=='month',maxRotation:0,padding:6,callback:grainTick(state.grain)}},
@@ -465,7 +466,7 @@ function renderChart(){
 }
 
 function renderChart2(){
-  const idxs=visIdx(); const B=grainBuckets(SPINE,idxs,state.grain);
+  const {B,omit}=chartPeriods(visIdx(),['cases_filed']);
   const labels=grainLabels(B), ymAxis=B.map(b=>SPINE[b.idxs[0]]);
   const allSel=(state.cats.has('ALL')||state.cats.size===0);
   const cats=allSel?CATLIST:[...state.cats];
@@ -483,11 +484,12 @@ function renderChart2(){
     datasets=cats.map(c=>{ const col=catColor(c); return {label:c,data:totB.map((t,bi)=>t?100*cAB[c][bi]/t:null),borderColor:col,backgroundColor:col+'cc',fill:true,tension:.2,pointRadius:0,borderWidth:0.8,_pct:true,_col:col,_stacked:true}; });
   }
   document.getElementById("legend2").innerHTML=(state.mixMode==='stacked'?datasets:[{label:datasets[0].label,borderColor:'#212123'}]).map(ds=>`<span class="lg"><span class="sw" style="background:${ds.borderColor};box-shadow:inset 0 0 0 1px var(--mut)"></span>${ds.label}</span>`).join("")
+    + omitChip(omit)
     + (PV.anyProv(flagsMix)?PV.legendChip(nMix,'mix'):'');
   document.getElementById("chart2Title").textContent="Program Category Distribution";
   if(typeof window==='undefined'||!window.Chart){ return; }
   const stacked=state.mixMode==='stacked';
-  const cfg={type:'line',data:{labels,datasets,_ym:ymAxis,_prov:PV.anyProv(flagsMix)?flagsMix:null},
+  const cfg={type:'line',data:{labels,datasets,_ym:ymAxis,_omit:omit,_prov:PV.anyProv(flagsMix)?flagsMix:null},
     options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
       plugins:{legend:{display:false},tooltip:TT},
       scales:{x:{grid:{display:false,drawTicks:false},ticks:{color:'#6b6c68',font:{size:11},autoSkip:state.grain!=='month',maxRotation:0,padding:6,callback:grainTick(state.grain)}},
@@ -525,15 +527,17 @@ const C3={
 };
 let chart3=null, M3=null;
 function chart3Model(){
-  const B=grainBuckets(SPINE,visIdx(),state.grain);
-  const R=bucketComp(aggregateRaw(NAT,FULL,SPINE,state.dists,state.cats),B);
-  const den=R.dt, totDen=den.reduce((a,b)=>a+b,0);
+  const idxs=visIdx(), {B,omit}=chartPeriods(idxs,['defendants_terminated']);
+  const raw=aggregateRaw(NAT,FULL,SPINE,state.dists,state.cats), R=bucketComp(raw,B);
+  // The whole-range shares and the empty state read every month selected, not only the periods drawn.
+  const sumAll=a=>idxs.reduce((s,i)=>s+(a[i]||0),0);
+  const den=R.dt, totDen=sumAll(raw.dt);
   const shares={}, range={};
   for(const k of ['guilty',...DISP3.map(d=>d[0])]){
     shares[k]=den.map((t,i)=>t>0?100*R[k][i]/t:null);
-    range[k]=totDen>0?100*R[k].reduce((a,b)=>a+b,0)/totDen:null; }
+    range[k]=totDen>0?100*sumAll(raw[k])/totDen:null; }
   const n=PV.n('defendants_terminated',PVOPT);
-  return {B,labels:grainLabels(B),ymAxis:B.map(b=>SPINE[b.idxs[0]]),shares,range,n,flags:PV.bucketFlags(SPINE,B,n),empty:totDen===0};
+  return {B,omit,labels:grainLabels(B),ymAxis:B.map(b=>SPINE[b.idxs[0]]),shares,range,n,flags:PV.bucketFlags(SPINE,B,n),empty:totDen===0};
 }
 function renderChart3(){
   M3=null;
@@ -544,11 +548,12 @@ function renderChart3(){
   const anyProv=PV.anyProv(M.flags);
   lg.innerHTML=DISP3.map(([k,name,col])=>`<span class="lg"><span class="sw" style="background:${col};box-shadow:inset 0 0 0 1px var(--mut)"></span>${name}</span>`).join('')
     + (grainAnyPartial(M.B)?'<span class="lg" style="color:var(--mut)">* partial period (fewer months than the full period)</span>':'')
+    + omitChip(M.omit)
     + (anyProv?PV.legendChip(M.n,'mix'):'');
   M3=M;
   if(typeof window==='undefined'||!window.Chart){ return; }
   const datasets=DISP3.map(([k,name,col])=>({label:name,data:M.shares[k],borderColor:col,backgroundColor:col+'cc',fill:true,tension:.2,pointRadius:0,borderWidth:0.8,_pct:true,_col:col,_stacked:true}));
-  const cfg={type:'line',data:{labels:M.labels,datasets:datasets.slice().reverse(),_ym:M.ymAxis,_prov:anyProv?M.flags:null},
+  const cfg={type:'line',data:{labels:M.labels,datasets:datasets.slice().reverse(),_ym:M.ymAxis,_omit:M.omit,_prov:anyProv?M.flags:null},
     options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
       plugins:{legend:{display:false},tooltip:TT},
       scales:{x:{grid:{display:false,drawTicks:false},ticks:{color:'#6b6c68',font:{size:11},autoSkip:state.grain!=='month',maxRotation:0,padding:6,callback:grainTick(state.grain)}},

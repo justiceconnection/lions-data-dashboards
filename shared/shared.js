@@ -114,6 +114,19 @@ function grainLabels(B){ return B.map(b=>b.label+(b.partial?'*':'')); }   // "*"
 function monthLong(ym){ const M=['January','February','March','April','May','June','July','August','September','October','November','December'];
   const p=String(ym||'').split('-'); return p.length<2?'':M[(+p[1]||1)-1]+' '+p[0]; }
 function grainAnyPartial(B){ return B.some(b=>b.partial); }
+// COMPLETE PERIODS. A fiscal year or a quarter with months missing from the selected range is shorter than its neighbours, so on a flow it reads as a drop that never happened. Charts leave it off and say so; the averages and middle values above them read complete periods only. "Complete" is grainBuckets()'s own `partial` flag and nothing else, so no year or month is named here and a period returns by itself once its last month loads. At month grain every bucket is complete, so nothing below changes the month view.
+function wholeBuckets(B){ return B.filter(b=>!b.partial); }
+// The periods a chart draws: the complete ones. With only one, the longer partial period is drawn beside it, because a single point leaves an area chart blank (a tie keeps the earlier); with none, every period is drawn.
+function drawnBuckets(B){ const w=wholeBuckets(B); if(!w.length) return B; if(w.length>1) return w;
+  const keep=B.filter(b=>b.partial).sort((x,y)=>y.months-x.months)[0]; return B.filter(b=>b===w[0]||b===keep); }
+// The periods for one chart and the words for what it leaves off. `metrics` is every metric the chart plots. A stock is a month-end reading, valid in any month, so a chart carrying one keeps every period on its axis and its flow lines stop short instead (see seriesFor() on the pages that plot both).
+function chartPeriods(idxs, metrics){ const all=grainBuckets(SPINE,idxs,state.grain), isStock=m=>window.LIONS_PROV.family(m)==='stock';
+  const stock=metrics.some(isStock), gone=all.filter(b=>!drawnBuckets(all).includes(b)).map(b=>b.label);
+  let omit='';
+  if(gone.length && !metrics.every(isStock)){ const C=window.LIONS_TOPLINE.COPY, unit=C.partUnit[state.grain];
+    omit=(stock?C.notShownPend:C.notShown).replace('{list}',gone.join(' and ')).replace('{unit}',unit[gone.length>1?1:0]); }
+  return {B:stock?all:drawnBuckets(all), omit}; }
+function omitChip(omit){ return omit?'<span class="lg" style="color:var(--mut)">'+omit+'</span>':''; }
 // grain-aware x-axis tick label: month keeps the "year at January" behavior; coarser grains show every label.
 function grainTick(grain){ return function(v,index){ const l=this.getLabelForValue(v); if(!l) return '';
   if(grain && grain!=='month') return l; const s=String(l).split('-'); return (s[1]==='01'||index===0)?s[0]:''; }; }
@@ -160,6 +173,10 @@ function chartToSVG(chart, opts){
   datasets.forEach((ds,i)=>{ const m=chart.getDatasetMeta(i); if(m&&m.hidden) return;
     const col = ds._col || ds.borderColor || (Array.isArray(ds.backgroundColor)?ds.backgroundColor[0]:ds.backgroundColor) || '#333';
     items.push({label: ds.label||('Series '+(i+1)), col: typeof col==='string'?col:'#333'}); });
+  // The periods the chart leaves off, in the same words as the on-page key. No swatch, and broken into lines that fit, so a narrow export never cuts it off.
+  if(chart.data&&chart.data._omit){ const room=Math.floor((W-8-pad-22)/6.2); let line='';
+    for(const w of chart.data._omit.split(' ')){ if(line&&line.length+1+w.length>room){ items.push({label:line,col:'none'}); line=w; } else line+=(line?' ':'')+w; }
+    items.push({label:line,col:'none'}); }
   let rows=1, lx=pad;
   items.forEach(it=>{ const w=it.label.length*6.2+22; if(lx+w>W-8 && lx>pad){ rows++; lx=pad; } it._x=lx; it._row=rows; lx+=w; });
   const titleH = opts.title ? 20 : 0, legendH = items.length ? rows*16+8 : 0, top = titleH+legendH, totalH = H+top;
@@ -457,9 +474,17 @@ function mountDocMarkers(surface,root,labelToKey,base){
     bucketCount: '{n} {buckets}',
     bucketCountPart1: '{n} {buckets}, one of them a partial period',
     bucketCountPartN: '{n} {buckets}, {p} of them partial periods',
+    /* the same line on a count or a rate when the range holds partial periods: those figures read complete periods only. The two strings above are a stock's. */
+    bucketCountWhole: '{n} complete {buckets}',
+    bucketCountWhole1: '1 complete {bucket}',
+    bucketCountWhole0: 'No complete {buckets}',
+    /* what a chart leaves off, in its key and its SVG. {list} is the period labels, {unit} comes from partUnit below. */
+    notShown: 'Not shown: {list} (partial {unit})',
+    notShownPend: 'Not shown, except pending: {list} (partial {unit})',
+    partUnit: { cq: ['quarter', 'quarters'], fq: ['quarter', 'quarters'], fy: ['year', 'years'] },
     /* the "*" key. VERBATIM the string the four page scripts already print under their charts (web/scripts/index.page.js:475 and its three siblings), so the mark a reader meets under the chart means the same thing above it. The data table prints a DIFFERENT sentence for the same mark; unifying the three is an open question, not this change. */
     partKey: '* partial period (fewer months than the full period)',
-    /* on the highest and the lowest figure, and only where a part period was actually dropped. Measured: `Lowest fiscal year` over the default Criminal range is 48,427(FY2023) with the exclusion and 45,682 (FY2013*) without - a different year, 5.7% low, on nine months. */
+    /* on the highest, the lowest and the first-and-last figure, only where a part period was actually dropped, and on a comparison of averages or middle values. Measured: `Lowest fiscal year` over the default Criminal range is 48,427(FY2023) with the exclusion and 45,682 (FY2013*) without - a different year, 5.7% low, on nine months. */
     notePartExcluded: 'Partial periods are excluded.',
     /* the ratio-of-sums rule said out loud on the one figure a coarse grain makes newly misreadable: a reader who sees `Middle calendar quarter 95.03%` can assume the quarter is the average of its three monthly percentages. It is not. */
     defBucketRate: 'Each {bucket}\'s percentage is the share of {bucket} totals, not the average across months.',
@@ -596,7 +621,14 @@ function mountDocMarkers(surface,root,labelToKey,base){
       /* whole AND settled, in that order of reasons: a part period would be highest or lowest on its LENGTH and a provisional one on its REPORTING. Neither is about the caseload. The table MARKS a short bucket and prints it among its neighbours; the topline prints one bucket as a headline with nothing to compare it to, so it excludes instead. Measured: `Lowest fiscal year` over the default Criminal range is 48,427 (FY2023) with the exclusion and 45,682 (FY2013*) without. */
       if (!B[i].partial && !prov[i]) eligible.push(i);
     }
+    /* WHAT A PER-PERIOD FIGURE READS: the complete buckets, so a short one cannot pull an average or a middle value down. The values, the count and the months all come from the same buckets, which is what keeps a numerator and its divisor together. A stock reads every bucket: a month-end level is valid in any month. */
+    var use = M.kind === 'stock' ? B : wholeBuckets(B), drawn = drawnBuckets(B);
     return {
+      used: { n: use.length,
+              vals: vals.filter(function (v, j) { return use.indexOf(B[j]) >= 0; }),
+              idxs: use.reduce(function (a, b) { return a.concat(b.idxs); }, []) },
+      /* the first and the last bucket the chart draws */
+      ends: [B.indexOf(drawn[0]), B.indexOf(drawn[drawn.length - 1])],
       B: B, vals: vals, prov: prov, eligible: eligible, nPartial: nPart,
       /* the bucket's own label, carrying the SAME trailing "*" grainLabels() puts on the chart axis and the data table puts in its Period column. */
       labels: B.map(function (b) {
@@ -836,14 +868,15 @@ function mountDocMarkers(surface,root,labelToKey,base){
     return n;
   }
 
-  /* the period line's SECOND line, coarse grain only, and only on a figure that reads EVERY bucket in the period: the average, the middle one and a stock's reading. It is the divisor, on the face, beside the figure that divides by it. It is NOT printed beside Total, Overall rate, Share or the rate's denominator slot, which are grain-invariant and divide by nothing; NOT on the two extrema, which are computed over a SUBSET and would contradict the exclusion note directly underneath; and NOT on first-and-last, which names its two buckets on its own face. Empty at month grain, which is what keeps the strip identical to the state the copy was signed for. */
-  var READS_EVERY_BUCKET = { avg: 1, median: 1, read: 1 };
-  function bucketCountLine(P, grain, k) {
+  /* the period line's SECOND line, coarse grain only, and only on a figure that reads across the period's buckets: the average, the middle one and a stock's reading. On a count or a rate it counts complete buckets, the ones those figures read. It is the divisor, on the face, beside the figure that divides by it. It is NOT printed beside Total, Overall rate, Share or the rate's denominator slot, which are grain-invariant and divide by nothing; NOT on the two extrema, which are computed over a SUBSET and would contradict the exclusion note directly underneath; and NOT on first-and-last, which names its two buckets on its own face. Empty at month grain, which is what keeps the strip identical to the state the copy was signed for. */
+  var READS_ACROSS_BUCKETS = { avg: 1, median: 1, read: 1 };
+  function bucketCountLine(M, P, grain, k) {
     if (!grain || grain === 'month') return '';
-    if (!READS_EVERY_BUCKET[k]) return '';
+    if (!READS_ACROSS_BUCKETS[k]) return '';
     var tpl = P.nPartial === 0 ? COPY.bucketCount
+            : M.kind !== 'stock' ? (P.used.n === 0 ? COPY.bucketCountWhole0 : P.used.n === 1 ? COPY.bucketCountWhole1 : COPY.bucketCountWhole)
             : P.nPartial === 1 ? COPY.bucketCountPart1 : COPY.bucketCountPartN;
-    return gfill(tpl, grain).replace('{n}', String(P.B.length)).replace('{p}', String(P.nPartial));
+    return gfill(tpl, grain).replace('{n}', String(P.used.n)).replace('{p}', String(P.nPartial));
   }
 
   function figureFor(M, k, per) {
@@ -851,7 +884,7 @@ function mountDocMarkers(surface,root,labelToKey,base){
     /* THE ONE RE-BUCKETING. P.vals are the bucket values, already computed the way each kind requires: a count sums, a rate is a ratio of its summed components, a stock reads its last month. At month grain every bucket is one month and P.vals is M.series over the period, so every figure below is arithmetically what it was before the grain slots landed. */
     var P = periodGrain(M, idxs, grain);
     var f = { key: k, label: measureLabel(M, k), period: per.label, notes: [],
-              countLine: bucketCountLine(P, grain, k) };
+              countLine: bucketCountLine(M, P, grain, k) };
     var i, best, bi, v;
     switch (k) {
       /* ── GRAIN-INVARIANT. Not one of these four reads P, and none of them may be made to: a sum of sums is the same sum, and a ratio of two whole-period sums has no bucket in it. Measured identical at all four grains on the default Criminal range: 770,057 and 94.9604%. ─────────────────────────────────────────────── */
@@ -872,22 +905,24 @@ function mountDocMarkers(surface,root,labelToKey,base){
           /* {n} counts READINGS, not buckets: a period that starts before a stock's first reading has buckets with nothing in them */
           f.def = gfill(COPY.defStockAvg, grain).replace('{n}', String(c));
         } else {
-          /* the period total divided by the NUMBER OF BUCKETS, which is the mean of the bucket values and so the mean of what the chart plots. A part period is one bucket and counts as one; the divisor is on the face in f.countLine */
-          var t = levelOver(M, idxs);
-          f.v = t == null ? '-' : n1(t / P.B.length);
+          /* the total over the COMPLETE buckets divided by their number, which is the mean of the complete bucket values. The divisor is on the face in f.countLine */
+          var t = levelOver(M, P.used.idxs);
+          f.v = t == null ? '-' : n1(t / P.used.n);
+          if (!P.used.n) { f.unavailable = true; f.def = COPY.unavailable; }
         }
         break;
       case 'median':
-        var md = median(P.vals);
+        var md = median(P.used.vals);
         f.v = M.kind === 'stock' ? nInt(md) : fmtRate(M, md);
         /* THE FEW-VALUES THRESHOLD IS NOW A COUNT OF BUCKETS, not of months. The caveat exists because a median over few values moves on any one of them, and the values medianed here are the buckets. At month grain the two readings coincide, which is why 12 is unchanged. It is the one number here that is inherited rather than measured. */
         f.def = M.kind === 'stock' ? gfill(COPY.defStockMedian, grain).replace('{n}', String(P.vals.filter(function (x) { return x != null; }).length))
-              : M.kind === 'rate' ? gfill(COPY.defMedianRate, grain).replace('{n}', String(P.B.length))
-              : (P.B.length <= 12
-                  ? gfill(COPY.defMedianFew, grain).replace('{n}', String(P.B.length)).replace('{jack}', n2(jackknife(P.vals) || 0))
-                  : gfill(COPY.defMedian, grain).replace('{n}', String(P.B.length)));
+              : M.kind === 'rate' ? gfill(COPY.defMedianRate, grain).replace('{n}', String(P.used.n))
+              : (P.used.n <= 12
+                  ? gfill(COPY.defMedianFew, grain).replace('{n}', String(P.used.n)).replace('{jack}', n2(jackknife(P.used.vals) || 0))
+                  : gfill(COPY.defMedian, grain).replace('{n}', String(P.used.n)));
+        if (!P.used.n) { f.unavailable = true; f.def = COPY.unavailable; }
         /* the ratio-of-sums rule said out loud on the one figure a coarse grain makes newly misreadable. Silent at month grain, where there is nothing new to misread. */
-        if (M.kind === 'rate' && grain && grain !== 'month') f.def2 = gfill(COPY.defBucketRate, grain);
+        if (P.used.n && M.kind === 'rate' && grain && grain !== 'month') f.def2 = gfill(COPY.defBucketRate, grain);
         break;
       case 'best': case 'worst': case 'peak':
         best = null; bi = null;
@@ -919,9 +954,12 @@ function mountDocMarkers(surface,root,labelToKey,base){
         if (bi == null) { f.unavailable = true; f.def = COPY.unavailable; }
         break;
       case 'firstlast':
-        f.v = nInt(P.vals[0]) + ' and ' + nInt(P.vals[P.vals.length - 1]);   /* never a rate: see measureList */
-        f.sub = P.labels[0] + ' and ' + P.labels[P.labels.length - 1];
-        if (P.B[0].partial || P.B[P.B.length - 1].partial) f.notes.push(COPY.partKey);
+        /* the first and last periods THE CHART DRAWS, so the figure names two points a reader can see */
+        var e0 = P.ends[0], e1 = P.ends[1];
+        f.v = nInt(P.vals[e0]) + ' and ' + nInt(P.vals[e1]);   /* never a rate: see measureList */
+        f.sub = P.labels[e0] + ' and ' + P.labels[e1];
+        if (P.B[e0].partial || P.B[e1].partial) f.notes.push(COPY.partKey);
+        else if (P.nPartial > 0) f.notes.push(COPY.notePartExcluded);
         break;
       case 'read':
         /* THE LAST SETTLED MONTH IN THE CHART'S RANGE, with its date on its face. An earlier design read the NEWEST month and flagged it; every provisional string in the section was then struck, so the flag that design rested on no longer exists, and the one stated truncation exception applies - the civil pending stock rises 67.7% in ten months into the vintage edge and peaks there at 148,696 against a settled high of 110,090 in 2015-01. The date names which month it is, which is that rule's own instruction. Inside a COMPARISON the truncation is unchanged. AT A COARSE GRAIN this is the last settled BUCKET, read at the month it ends on, and the label stays `Reading at a date` because a date is a date at every grain - what moves is which date, and it is on the face. A part period is not excluded: its end is a real month-end level and the sub-line names the bucket so the reader can see it is short. */
@@ -943,9 +981,9 @@ function mountDocMarkers(surface,root,labelToKey,base){
     }
     /* at district level the average and the middle month are genuinely far apart.BOTH SIDES MOVE TOGETHER OR THE GAP IS NONSENSE: a monthly mean against a quarterly median prints a gap near 200% and reads as a data finding. Both are bucket quantities here, and at month grain both are what they were. */
     if (M.districtSel && (k === 'avg' || k === 'median') && M.kind === 'count') {
-      var tot = levelOver(M, idxs), mm = median(P.vals);
+      var tot = levelOver(M, P.used.idxs), mm = median(P.used.vals);
       if (tot != null && mm) {
-        f.notes.push(gfill(COPY.noteMeanMedian, grain).replace('{gap}', n1(Math.abs(tot / P.B.length - mm) / Math.abs(mm) * 100)));
+        f.notes.push(gfill(COPY.noteMeanMedian, grain).replace('{gap}', n1(Math.abs(tot / P.used.n - mm) / Math.abs(mm) * 100)));
       }
     }
     /* NO PER-FIGURE PROVISIONAL LINE. The obligation to mark the incomplete newest months is discharged by the ONE section mark, which paintChrome() puts at the top right of the box and which is reachable on hover, on focus, on tap and from the accessibility tree without opening anything. */
@@ -1042,11 +1080,11 @@ function mountDocMarkers(surface,root,labelToKey,base){
       return { v: best, fmt: nInt(best), sub: bi == null ? '' : P.labels[bi] };
     }
     if (measure === 'firstlast') {
-      return { v: null, fmt: nInt(P.vals[0]) + ' and ' + nInt(P.vals[P.vals.length - 1]),
-               sub: P.labels[0] + ' and ' + P.labels[P.labels.length - 1] };
+      return { v: null, fmt: nInt(P.vals[P.ends[0]]) + ' and ' + nInt(P.vals[P.ends[1]]),
+               sub: P.labels[P.ends[0]] + ' and ' + P.labels[P.ends[1]] };
     }
     if (measure === 'median') {
-      var md = median(P.vals);
+      var md = median(P.used.vals);
       return { v: md, fmt: M.kind === 'stock' ? nInt(md) : fmtRate(M, md), pts: M.kind === 'rate' };
     }
     if (M.kind === 'stock') {
@@ -1059,10 +1097,10 @@ function mountDocMarkers(surface,root,labelToKey,base){
       var ri = P.vals.length - 1;
       return { v: P.vals[ri], fmt: nInt(P.vals[ri]), sub: monthName(P.endMonth[ri]) };
     }
-    t = levelOver(M, idxs);
+    t = levelOver(M, measure === 'avg' ? P.used.idxs : idxs);
     if (measure === 'rate') return { v: t, fmt: fmtLevel(M, t), pts: true };
     /* `Average per {bucket}` prints the bare per-bucket figure and carries no `in total` sub-line: that sub-line is `Total`'s, and on the two forms that read per month by rule it is the only arithmetic difference between the two figures (spec 5.2f n.1). */
-    if (measure === 'avg') return { v: t == null ? null : t / P.B.length, fmt: t == null ? '-' : n1(t / P.B.length) };
+    if (measure === 'avg') return { v: t == null ? null : t / P.used.n, fmt: t == null ? '-' : n1(t / P.used.n) };
     /* `Total`'s own per-month reading on the unequal-length forms stays PER MONTH, because the length rule and the settled sentences that state it count months. This is the one divisor in the section that does not follow the grain. */
     if (mode === 'perMonth') return { v: t == null ? null : t / idxs.length, fmt: (t == null ? '-' : n1(t / idxs.length) + ' per month'), total: nInt(t) };
     return { v: t, fmt: fmtLevel(M, t) };
@@ -1107,6 +1145,8 @@ function mountDocMarkers(surface,root,labelToKey,base){
     if (measure === 'total') return R.totalBasis;
     var c = figureClause(M, measure, R.form);
     if (!c) return R.totalBasis;
+    /* a count's or a rate's average and middle value read complete periods only; a month is always complete, so the month sentences stand alone */
+    if (M.kind !== 'stock' && M.grain !== 'month' && (measure === 'avg' || measure === 'median')) c += ' ' + COPY.notePartExcluded;
     c = gfill(c, M.grain);
     return R.periods ? c + ' ' + R.periods : c;
   }
@@ -1338,8 +1378,8 @@ function mountDocMarkers(surface,root,labelToKey,base){
     var firstMonth = M.spine[Math.min(ixA[0], ixB[0])];
     var longest = Math.max(ixA.length, ixB.length);
     /* THE FEW-VALUES CAVEAT IS A PROPERTY OF THE PAIR (spec 5.2f, Middle month row). If EITHER side has twelve values or fewer, the leave-one-out span is computed over the  two periods ACTUALLY compared and the WIDER of the two is printed - the pair is only as settled as its less settled side. Count metrics only.
-       A MEDIAN IS TAKEN OVER THE BUCKETS, so "few values" is a count of buckets on both sides. At Month grain a bucket is a month and this is the test it always was. */
-    var nbA = periodGrain(M, ixA, M.grain).B.length, nbB = periodGrain(M, ixB, M.grain).B.length;
+       A MEDIAN IS TAKEN OVER THE COMPLETE BUCKETS, so "few values" is a count of those on both sides. At Month grain a bucket is a month and this is the test it always was. */
+    var nbA = periodGrain(M, ixA, M.grain).used.n, nbB = periodGrain(M, ixB, M.grain).used.n;
     if (o.measure === 'median' && M.kind === 'count' && Math.min(nbA, nbB) <= 12) {
       var jk = Math.max(jackknife(ixA.map(function (i) { return M.series[i]; })) || 0,
                         jackknife(ixB.map(function (i) { return M.series[i]; })) || 0);

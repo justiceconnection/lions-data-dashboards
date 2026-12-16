@@ -116,7 +116,7 @@ function scopeText(){ const dt=(state.dists.has('National')||state.dists.size===
 
 const TT={enabled:false,external:extTooltip};
 function renderChart(){
-  const idxs=visIdx(); const B=grainBuckets(SPINE,idxs,state.grain);
+  const {B,omit}=chartPeriods(visIdx(),[PROV_METRIC]);
   const labels=grainLabels(B), ymAxis=B.map(b=>SPINE[b.idxs[0]]);
   const rs=selReasons();
   // ratio-of-sums: bucket each reason's monthly series, then normalize by the bucketed total of selected reasons
@@ -127,11 +127,12 @@ function renderChart(){
   const nProv=PV.n(PROV_METRIC,PVOPT), flagsProv=PV.bucketFlags(SPINE,B,nProv);
   const datasets=rs.map(r=>{ const col=RCOLOR[r]; return {label:r,data:totals.map((t,bi)=>t?100*rB[r][bi]/t:null),borderColor:col,backgroundColor:col+'cc',fill:true,tension:.2,pointRadius:0,borderWidth:0.8,_pct:true,_col:col,_stacked:true}; });
   document.getElementById("legend").innerHTML=rs.map(r=>`<span class="lg"><span class="sw" style="background:${RCOLOR[r]}"></span>${r}</span>`).join("")
+    + omitChip(omit)
     + (PV.anyProv(flagsProv)?PV.legendChip(nProv,'mix'):'');
   document.getElementById("chart1Title").textContent="Matters declined by reason - % share (stacked) - "+scopeText();
   if(typeof window==='undefined'||!window.Chart) return;
   if(chart) chart.destroy();
-  chart=mkChart(document.getElementById('chart').getContext('2d'),{type:'line',data:{labels,datasets:datasets.slice().reverse(),_ym:ymAxis,_prov:PV.anyProv(flagsProv)?flagsProv:null},
+  chart=mkChart(document.getElementById('chart').getContext('2d'),{type:'line',data:{labels,datasets:datasets.slice().reverse(),_ym:ymAxis,_omit:omit,_prov:PV.anyProv(flagsProv)?flagsProv:null},
     options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
       plugins:{legend:{display:false},tooltip:TT},
       scales:{x:{grid:{display:false,drawTicks:false},ticks:{color:'#6b6c68',font:{size:11},autoSkip:state.grain!=='month',maxRotation:0,padding:6,callback:grainTick(state.grain)}},
@@ -139,7 +140,7 @@ function renderChart(){
     plugins:[adminBands,PV.plugin]});
 }
 function renderChart2(){
-  const idxs=visIdx(); const B=grainBuckets(SPINE,idxs,state.grain);
+  const {B,omit}=chartPeriods(visIdx(),[PROV_METRIC]);
   const labels=grainLabels(B), ymAxis=B.map(b=>SPINE[b.idxs[0]]), pr=B.map(b=>b.partial?3.2:0), anyPartial=grainAnyPartial(B);
   const rs=selReasons();
   const totalArr=SPINE.map((_,i)=>rs.reduce((a,r)=>a+SER[r][i],0));
@@ -148,11 +149,12 @@ function renderChart2(){
   const datasets=[PV.decorateLine({label:'Total declined (selected reasons)',data,borderColor:'#212123',backgroundColor:'rgba(33,33,35,.10)',fill:true,tension:.25,pointRadius:pr,pointStyle:'circle',pointBackgroundColor:'#fff',pointBorderColor:'#212123',pointBorderWidth:1.4,pointHoverRadius:4,borderWidth:2,spanGaps:true,_col:'#212123'},flagsProv,pr)];
   document.getElementById("legend2").innerHTML=`<span class="lg"><span class="sw" style="background:#212123"></span>Total of selected reasons</span>`
     +(anyPartial?'<span class="lg" style="color:var(--mut)">* partial period (fewer months than the full period)</span>':'')
+    +omitChip(omit)
     +(PV.anyProv(flagsProv)?PV.legendChip(nProv,PV.dir(PROV_METRIC)):'');   // separate marker from "*" - two different facts
   document.getElementById("chart2Title").textContent="Matters declined - total of selected reasons";
   if(typeof window==='undefined'||!window.Chart) return;
   if(chart2) chart2.destroy();
-  chart2=mkChart(document.getElementById('chart2').getContext('2d'),{type:'line',data:{labels,datasets,_ym:ymAxis,_prov:PV.anyProv(flagsProv)?flagsProv:null},
+  chart2=mkChart(document.getElementById('chart2').getContext('2d'),{type:'line',data:{labels,datasets,_ym:ymAxis,_omit:omit,_prov:PV.anyProv(flagsProv)?flagsProv:null},
     options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
       plugins:{legend:{display:false},tooltip:TT},
       scales:{x:{grid:{display:false,drawTicks:false},ticks:{color:'#6b6c68',font:{size:11},autoSkip:state.grain!=='month',maxRotation:0,padding:6,callback:grainTick(state.grain)}},

@@ -411,11 +411,12 @@ const TT={enabled:false,external:extTooltip};
 // window's first month, is exactly what made this chart disagree with its own table by a
 // constant 38,768. A flow or a ratio is unchanged: bucket the component counts first,
 // then run the metric formula - never the mean of the per-month rates.
-function seriesFor(dists,cats,metric,B){ const R=agg(dists,cats,state.role);
+// Beside a stock the axis keeps every period, so a flow is blank on the ones it does not draw.
+function seriesFor(dists,cats,metric,B){ const R=agg(dists,cats,state.role); const drawn=drawnBuckets(B);
   return PV.family(metric)==='stock' ? bucketEnd(metricArray(R,metric),B)
-                                     : metricArray(bucketComp(R,B),metric); }
+                                     : metricArray(bucketComp(R,B),metric).map((v,i)=>drawn.includes(B[i])?v:null); }
 function renderChart(){
-  const idxs=visIdx(); const B=grainBuckets(SPINE,idxs,state.grain);
+  const {B,omit}=chartPeriods(visIdx(),[state.metric,...(state.ax2by==='metric'?state.ax2sel:[])]);
   const labels=grainLabels(B), ymAxis=B.map(b=>SPINE[b.idxs[0]]), pr=B.map(b=>b.partial?3.2:0), anyPartial=grainAnyPartial(B);
   const pct=false;
   const left=buildSeries(leftItems(),'y');
@@ -444,18 +445,19 @@ function renderChart(){
      + (anyPartial?'<span class="lg" style="color:var(--mut)">* partial period (fewer months than the full period)</span>':'')
      + (mpOn?'<span class="lg" style="color:var(--mut)">'+MP_COPY.wobble+'</span>':'')
      + (mpOn&&mpStartsLate()?'<span class="lg" style="color:var(--mut)">'+MP_COPY.start.replace('{first_month}',monthLong(mattersFrom()))+'</span>':'')
+     + omitChip(omit)
      + (PV.anyProv(flagsZone)?PV.legendChip(nZone,provDir):'');   // separate marker from "*" - two different facts
   document.getElementById("chartTitle").textContent=metricLabel(state.metric)+" - "+state.role+" - by "+(state.seriesBy==='category'?'cause of action':'district');
   if(typeof window==='undefined'||!window.Chart){ return; }
   if(chart) chart.destroy();
-  chart=mkChart(document.getElementById('chart').getContext('2d'),{type:'line',data:{labels,datasets,_ym:ymAxis,_prov:PV.anyProv(flagsZone)?flagsZone:null},
+  chart=mkChart(document.getElementById('chart').getContext('2d'),{type:'line',data:{labels,datasets,_ym:ymAxis,_omit:omit,_prov:PV.anyProv(flagsZone)?flagsZone:null},
     options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
       plugins:{legend:{display:false},tooltip:TT},
       scales:baseScales(false,rAxisTitle,anyR)},plugins:[adminBands,PV.plugin]});
 }
 
 function renderChart2(){
-  const idxs=visIdx(); const B=grainBuckets(SPINE,idxs,state.grain);
+  const {B,omit}=chartPeriods(visIdx(),[state.basis==='cases'?'cases_filed':'matters_received']);
   const labels=grainLabels(B), ymAxis=B.map(b=>SPINE[b.idxs[0]]); const pf=primaryFlow();
   const allSel=(state.cats.has('ALL')||state.cats.size===0); const cats=allSel?CATLIST:[...state.cats];
   const totB=bucketSum(agg(state.dists,new Set(['ALL']),state.role)[pf],B);
@@ -468,12 +470,13 @@ function renderChart2(){
     datasets=[{label:(allSel?'All causes':cats.join(', ')),data,borderColor:'#212123',backgroundColor:'rgba(33,33,35,.10)',fill:true,tension:.25,pointRadius:0,borderWidth:2,_pct:true,_col:'#212123'}];
   } else { datasets=cats.map((c2,j)=>{const col=CATPAL[(CATLIST.indexOf(c2)+1)%CATPAL.length];return {label:c2,data:totB.map((t,bi)=>t?100*cAB[c2][bi]/t:null),borderColor:col,backgroundColor:col+'cc',fill:true,tension:.2,pointRadius:0,borderWidth:0.8,_pct:true,_col:col,_stacked:true};}); }
   document.getElementById("legend2").innerHTML=(state.mixMode==='stacked'?datasets:[{label:datasets[0].label,borderColor:'#212123'}]).map(ds=>`<span class="lg"><span class="sw" style="background:${ds.borderColor};box-shadow:inset 0 0 0 1px var(--mut)"></span>${ds.label}</span>`).join("")
+    + omitChip(omit)
     + (PV.anyProv(flagsMix)?PV.legendChip(nMix,'mix'):'');
   document.getElementById("chart2Title").textContent="Cause of action mix - % of "+primaryLabel()+(state.mixMode==='stacked'?" (stacked)":" (combined)");
   if(typeof window==='undefined'||!window.Chart) return;
   datasets=datasets.slice().reverse();
   if(chart2) chart2.destroy();
-  chart2=mkChart(document.getElementById('chart2').getContext('2d'),{type:'line',data:{labels,datasets,_ym:ymAxis,_prov:PV.anyProv(flagsMix)?flagsMix:null},
+  chart2=mkChart(document.getElementById('chart2').getContext('2d'),{type:'line',data:{labels,datasets,_ym:ymAxis,_omit:omit,_prov:PV.anyProv(flagsMix)?flagsMix:null},
     options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false},tooltip:TT},
       scales:{x:{grid:{display:false,drawTicks:false},ticks:{color:'#6b6c68',font:{size:11},autoSkip:state.grain!=='month',maxRotation:0,padding:6,callback:grainTick(state.grain)}},y:{stacked:state.mixMode==='stacked',beginAtZero:true,title:{display:true,text:'% of '+primaryLabel(),color:'#6b6c68',font:{size:11}},ticks:{color:'#6b6c68',font:{size:11},callback:v=>v+'%'},grid:{color:'#e6e6e3'}}}},plugins:[adminBands,PV.plugin]});
 }
@@ -482,7 +485,7 @@ function renderChart3(){
   const box=document.getElementById('chart3box'), msg=document.getElementById('chart3msg');
   if(state.basis!=='cases'){ box.style.display='none'; msg.style.display='block'; msg.textContent='No disposition data for Matters - court dispositions apply to Cases only. Switch the basis toggle to Cases.'; document.getElementById('legend3').innerHTML=''; if(chart3){chart3.destroy();chart3=null;} return; }
   box.style.display=''; msg.style.display='none';
-  const idxs=visIdx(); const B=grainBuckets(SPINE,idxs,state.grain);
+  const {B,omit}=chartPeriods(visIdx(),['cases_terminated']);
   const labels=grainLabels(B), ymAxis=B.map(b=>SPINE[b.idxs[0]]);
   const R=agg(state.dists,state.cats,state.role);
   const ctB=bucketSum(R.ct,B);
@@ -492,10 +495,11 @@ function renderChart3(){
   // Disposition mix is normalised on cases terminated -> outflow window (6).
   const nDisp=PV.n('cases_terminated',PVOPT), flagsDisp=PV.bucketFlags(SPINE,B,nDisp);
   document.getElementById("legend3").innerHTML=DISP.map(([k,name,col])=>`<span class="lg"><span class="sw" style="background:${col}"></span>${name}</span>`).join("")
+    + omitChip(omit)
     + (PV.anyProv(flagsDisp)?PV.legendChip(nDisp,'mix'):'');
   if(typeof window==='undefined'||!window.Chart) return;
   if(chart3) chart3.destroy();
-  chart3=mkChart(document.getElementById('chart3').getContext('2d'),{type:'line',data:{labels,datasets:datasets.slice().reverse(),_ym:ymAxis,_prov:PV.anyProv(flagsDisp)?flagsDisp:null},
+  chart3=mkChart(document.getElementById('chart3').getContext('2d'),{type:'line',data:{labels,datasets:datasets.slice().reverse(),_ym:ymAxis,_omit:omit,_prov:PV.anyProv(flagsDisp)?flagsDisp:null},
     options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false},tooltip:TT},
       scales:{x:{grid:{display:false,drawTicks:false},ticks:{color:'#6b6c68',font:{size:11},autoSkip:state.grain!=='month',maxRotation:0,padding:6,callback:grainTick(state.grain)}},y:{stacked:true,beginAtZero:true,title:{display:true,text:'% of cases terminated',color:'#6b6c68',font:{size:11}},ticks:{color:'#6b6c68',font:{size:11},callback:v=>v+'%'},grid:{color:'#e6e6e3'}}}},plugins:[adminBands,PV.plugin]});
 }

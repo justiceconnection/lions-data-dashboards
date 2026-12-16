@@ -357,7 +357,7 @@ ym,department,subagency,reason,declined
 2024-05,ALL,ALL,Alternative to Federal Prosecution,116
 2024-06,ALL,ALL,Alternative to Federal Prosecution,106
 2024-07,ALL,ALL,Alternative to Federal Prosecution,99
-2024-08,ALL,ALL,Alternative to Federal Prosecution,172
+2024-08,ALL,ALL,Alternative to Federal Prosecution,173
 2024-09,ALL,ALL,Alternative to Federal Prosecution,294
 2024-10,ALL,ALL,Alternative to Federal Prosecution,187
 2024-11,ALL,ALL,Alternative to Federal Prosecution,103
@@ -368,7 +368,7 @@ ym,department,subagency,reason,declined
 2025-04,ALL,ALL,Alternative to Federal Prosecution,170
 2025-05,ALL,ALL,Alternative to Federal Prosecution,98
 2025-06,ALL,ALL,Alternative to Federal Prosecution,153
-2025-07,ALL,ALL,Alternative to Federal Prosecution,160
+2025-07,ALL,ALL,Alternative to Federal Prosecution,159
 2025-08,ALL,ALL,Alternative to Federal Prosecution,162
 2025-09,ALL,ALL,Alternative to Federal Prosecution,239
 2025-10,ALL,ALL,Alternative to Federal Prosecution,94
@@ -380,9 +380,10 @@ ym,department,subagency,reason,declined
 2026-04,ALL,ALL,Alternative to Federal Prosecution,125
 2026-05,ALL,ALL,Alternative to Federal Prosecution,117
 2026-06,ALL,ALL,Alternative to Federal Prosecution,105
-2026-07,ALL,ALL,Alternative to Federal Prosecution,112
-2026-08,ALL,ALL,Alternative to Federal Prosecution,136
-2026-09,ALL,ALL,Alternative to Federal Prosecution,307
+2026-07,ALL,ALL,Alternative to Federal Prosecution,114
+2026-08,ALL,ALL,Alternative to Federal Prosecution,140
+2026-09,ALL,ALL,Alternative to Federal Prosecution,323
+2026-10,ALL,ALL,Alternative to Federal Prosecution,156
 1994-10,ALL,ALL,Defendant Unavailable,512
 1994-11,ALL,ALL,Defendant Unavailable,513
 1994-12,ALL,ALL,Defendant Unavailable,502
@@ -578,7 +579,7 @@ ym,department,subagency,reason,declined
 2010-10,ALL,ALL,Defendant Unavailable,303
 2010-11,ALL,ALL,Defendant Unavailable,294
 2010-12,ALL,ALL,Defendant Unavailable,288
-2011-01,ALL,ALL,Defendant Unavailable,366
+2011-01,ALL,ALL,Defendant Unavailable,365
 2011-02,ALL,ALL,Defendant Unavailable,371
 2011-03,ALL,ALL,Defendant Unavailable,718
 2011-04,ALL,ALL,Defendant Unavailable,371
@@ -748,11 +749,11 @@ ym,department,subagency,reason,declined
 2024-12,ALL,ALL,Defendant Unavailable,30
 2025-01,ALL,ALL,Defendant Unavailable,44
 2025-02,ALL,ALL,Defendant Unavailable,133
-2025-03,ALL,ALL,Defendant Unavailable,66
-2025-04,ALL,ALL,Defendant Unavailable,36
+2025-03,ALL,ALL,Defendant Unavailable,68
+2025-04,ALL,ALL,Defendant Unavailable,37
 2025-05,ALL,ALL,Defendant Unavailable,47
 2025-06,ALL,ALL,Defendant Unavailable,34
-2025-07,ALL,ALL,Defendant Unavailable,34
+2025-07,ALL,ALL,Defendant Unavailable,35
 2025-08,ALL,ALL,Defendant Unavailable,45
 2025-09,ALL,ALL,Defendant Unavailable,82
 2025-10,ALL,ALL,Defendant Unavailable,31
@@ -765,8 +766,9 @@ ym,department,subagency,reason,declined
 2026-05,ALL,ALL,Defendant Unavailable,30
 2026-06,ALL,ALL,Defendant Unavailable,37
 2026-07,ALL,ALL,Defendant Unavailable,43
-2026-08,ALL,ALL,Defendant Unavailable,48
-2026-09,ALL,ALL,Defendant Unavailable,76
+2026-08,ALL,ALL,Defendant Unavailable,49
+2026-09,ALL,ALL,Defendant Unavailable,82
+2026-10,ALL,ALL,Defendant Unavailable,32
 1994-10,ALL,ALL,Insufficient Evidence,992
 1994-11,ALL,ALL,Insufficient Evidence,1048
 1994-12,ALL,ALL,Insufficient Evidence,948
@@ -1089,13 +1091,13 @@ ym,department,subagency,reason,declined
 2021-05,ALL,ALL,Insufficient Evidence,800
 2021-06,ALL,ALL,Insufficient Evidence,778
 2021-07,ALL,ALL,Insufficient Evidence,1062
-2021-08,ALL,ALL,Insufficient Evidence,1385
-2021-09,ALL,ALL,Insufficient Evidence,2406
+2021-08,ALL,ALL,Insufficient Evidence,1386
+2021-09,ALL,ALL,Insufficient Evidence,2407
 2021-10,ALL,ALL,Insufficient Evidence,914
 2021-11,ALL,ALL,Insufficient Evidence,720
 2021-12,ALL,ALL,Insufficient Evidence,707
 2022-01,ALL,ALL,Insufficient Evidence,873
-2022-02,ALL,ALL,Insufficient Evidence,1450
+2022-02,ALL,ALL,Insufficient Evidence,1449
 2022-03,ALL,ALL,Insufficient Evidence,2400
 2022-04,ALL,ALL,Insufficient Evidence,956
 2022-05,ALL,ALL,Insufficient Evidence,881
@@ -1121,36 +1123,37 @@ ym,department,subagency,reason,declined
 2024-01,ALL,ALL,Insufficient Evidence,879
 2024-02,ALL,ALL,Insufficient Evidence,1256
 2024-03,ALL,ALL,Insufficient Evidence,2121
-2024-04,ALL,ALL,Insufficient Evidence,1042
+2024-04,ALL,ALL,Insufficient Evidence,1041
 2024-05,ALL,ALL,Insufficient Evidence,905
 2024-06,ALL,ALL,Insufficient Evidence,791
 2024-07,ALL,ALL,Insufficient Evidence,1034
-2024-08,ALL,ALL,Insufficient Evidence,1244
-2024-09,ALL,ALL,Insufficient Evidence,2486
+2024-08,ALL,ALL,Insufficient Evidence,1243
+2024-09,ALL,ALL,Insufficient Evidence,2487
 2024-10,ALL,ALL,Insufficient Evidence,1001
 2024-11,ALL,ALL,Insufficient Evidence,595
 2024-12,ALL,ALL,Insufficient Evidence,691
-2025-01,ALL,ALL,Insufficient Evidence,880
-2025-02,ALL,ALL,Insufficient Evidence,5696
+2025-01,ALL,ALL,Insufficient Evidence,881
+2025-02,ALL,ALL,Insufficient Evidence,5699
 2025-03,ALL,ALL,Insufficient Evidence,2130
-2025-04,ALL,ALL,Insufficient Evidence,925
+2025-04,ALL,ALL,Insufficient Evidence,926
 2025-05,ALL,ALL,Insufficient Evidence,813
-2025-06,ALL,ALL,Insufficient Evidence,787
-2025-07,ALL,ALL,Insufficient Evidence,912
+2025-06,ALL,ALL,Insufficient Evidence,788
+2025-07,ALL,ALL,Insufficient Evidence,917
 2025-08,ALL,ALL,Insufficient Evidence,1127
 2025-09,ALL,ALL,Insufficient Evidence,2151
-2025-10,ALL,ALL,Insufficient Evidence,908
-2025-11,ALL,ALL,Insufficient Evidence,674
+2025-10,ALL,ALL,Insufficient Evidence,907
+2025-11,ALL,ALL,Insufficient Evidence,675
 2025-12,ALL,ALL,Insufficient Evidence,744
-2026-01,ALL,ALL,Insufficient Evidence,773
-2026-02,ALL,ALL,Insufficient Evidence,1032
-2026-03,ALL,ALL,Insufficient Evidence,2182
-2026-04,ALL,ALL,Insufficient Evidence,1085
-2026-05,ALL,ALL,Insufficient Evidence,854
-2026-06,ALL,ALL,Insufficient Evidence,731
-2026-07,ALL,ALL,Insufficient Evidence,1203
-2026-08,ALL,ALL,Insufficient Evidence,1442
-2026-09,ALL,ALL,Insufficient Evidence,2925
+2026-01,ALL,ALL,Insufficient Evidence,775
+2026-02,ALL,ALL,Insufficient Evidence,1034
+2026-03,ALL,ALL,Insufficient Evidence,2181
+2026-04,ALL,ALL,Insufficient Evidence,1087
+2026-05,ALL,ALL,Insufficient Evidence,858
+2026-06,ALL,ALL,Insufficient Evidence,734
+2026-07,ALL,ALL,Insufficient Evidence,1212
+2026-08,ALL,ALL,Insufficient Evidence,1463
+2026-09,ALL,ALL,Insufficient Evidence,3036
+2026-10,ALL,ALL,Insufficient Evidence,942
 1994-10,ALL,ALL,Legally Barred,40
 1994-11,ALL,ALL,Legally Barred,182
 1994-12,ALL,ALL,Legally Barred,30
@@ -1528,13 +1531,14 @@ ym,department,subagency,reason,declined
 2025-12,ALL,ALL,Legally Barred,23
 2026-01,ALL,ALL,Legally Barred,25
 2026-02,ALL,ALL,Legally Barred,32
-2026-03,ALL,ALL,Legally Barred,56
+2026-03,ALL,ALL,Legally Barred,57
 2026-04,ALL,ALL,Legally Barred,26
 2026-05,ALL,ALL,Legally Barred,30
 2026-06,ALL,ALL,Legally Barred,24
 2026-07,ALL,ALL,Legally Barred,21
 2026-08,ALL,ALL,Legally Barred,36
-2026-09,ALL,ALL,Legally Barred,52
+2026-09,ALL,ALL,Legally Barred,53
+2026-10,ALL,ALL,Legally Barred,42
 1994-10,ALL,ALL,Matter Referred to Other Jurisdiction,484
 1994-11,ALL,ALL,Matter Referred to Other Jurisdiction,324
 1994-12,ALL,ALL,Matter Referred to Other Jurisdiction,323
@@ -1891,34 +1895,35 @@ ym,department,subagency,reason,declined
 2024-03,ALL,ALL,Matter Referred to Other Jurisdiction,413
 2024-04,ALL,ALL,Matter Referred to Other Jurisdiction,230
 2024-05,ALL,ALL,Matter Referred to Other Jurisdiction,236
-2024-06,ALL,ALL,Matter Referred to Other Jurisdiction,192
+2024-06,ALL,ALL,Matter Referred to Other Jurisdiction,193
 2024-07,ALL,ALL,Matter Referred to Other Jurisdiction,217
 2024-08,ALL,ALL,Matter Referred to Other Jurisdiction,300
 2024-09,ALL,ALL,Matter Referred to Other Jurisdiction,370
-2024-10,ALL,ALL,Matter Referred to Other Jurisdiction,207
+2024-10,ALL,ALL,Matter Referred to Other Jurisdiction,209
 2024-11,ALL,ALL,Matter Referred to Other Jurisdiction,120
 2024-12,ALL,ALL,Matter Referred to Other Jurisdiction,169
 2025-01,ALL,ALL,Matter Referred to Other Jurisdiction,213
-2025-02,ALL,ALL,Matter Referred to Other Jurisdiction,581
+2025-02,ALL,ALL,Matter Referred to Other Jurisdiction,582
 2025-03,ALL,ALL,Matter Referred to Other Jurisdiction,400
 2025-04,ALL,ALL,Matter Referred to Other Jurisdiction,238
 2025-05,ALL,ALL,Matter Referred to Other Jurisdiction,188
-2025-06,ALL,ALL,Matter Referred to Other Jurisdiction,205
+2025-06,ALL,ALL,Matter Referred to Other Jurisdiction,206
 2025-07,ALL,ALL,Matter Referred to Other Jurisdiction,253
 2025-08,ALL,ALL,Matter Referred to Other Jurisdiction,228
 2025-09,ALL,ALL,Matter Referred to Other Jurisdiction,367
-2025-10,ALL,ALL,Matter Referred to Other Jurisdiction,184
+2025-10,ALL,ALL,Matter Referred to Other Jurisdiction,183
 2025-11,ALL,ALL,Matter Referred to Other Jurisdiction,128
 2025-12,ALL,ALL,Matter Referred to Other Jurisdiction,160
 2026-01,ALL,ALL,Matter Referred to Other Jurisdiction,187
 2026-02,ALL,ALL,Matter Referred to Other Jurisdiction,209
 2026-03,ALL,ALL,Matter Referred to Other Jurisdiction,407
 2026-04,ALL,ALL,Matter Referred to Other Jurisdiction,207
-2026-05,ALL,ALL,Matter Referred to Other Jurisdiction,171
+2026-05,ALL,ALL,Matter Referred to Other Jurisdiction,173
 2026-06,ALL,ALL,Matter Referred to Other Jurisdiction,144
-2026-07,ALL,ALL,Matter Referred to Other Jurisdiction,196
-2026-08,ALL,ALL,Matter Referred to Other Jurisdiction,199
-2026-09,ALL,ALL,Matter Referred to Other Jurisdiction,416
+2026-07,ALL,ALL,Matter Referred to Other Jurisdiction,199
+2026-08,ALL,ALL,Matter Referred to Other Jurisdiction,203
+2026-09,ALL,ALL,Matter Referred to Other Jurisdiction,423
+2026-10,ALL,ALL,Matter Referred to Other Jurisdiction,181
 1994-10,ALL,ALL,Non-Prosecution Agreement,154
 1994-11,ALL,ALL,Non-Prosecution Agreement,157
 1994-12,ALL,ALL,Non-Prosecution Agreement,176
@@ -2169,6 +2174,7 @@ ym,department,subagency,reason,declined
 2026-04,ALL,ALL,Non-Prosecution Agreement,2
 2026-07,ALL,ALL,Non-Prosecution Agreement,1
 2026-08,ALL,ALL,Non-Prosecution Agreement,3
+2026-10,ALL,ALL,Non-Prosecution Agreement,3
 1994-10,ALL,ALL,Other,418
 1994-11,ALL,ALL,Other,513
 1994-12,ALL,ALL,Other,391
@@ -2553,6 +2559,7 @@ ym,department,subagency,reason,declined
 2026-07,ALL,ALL,Other,29
 2026-08,ALL,ALL,Other,36
 2026-09,ALL,ALL,Other,27
+2026-10,ALL,ALL,Other,14
 1994-10,ALL,ALL,Prioritization of Federal Resources and Interests,268
 1994-11,ALL,ALL,Prioritization of Federal Resources and Interests,211
 1994-12,ALL,ALL,Prioritization of Federal Resources and Interests,247
@@ -2769,7 +2776,7 @@ ym,department,subagency,reason,declined
 2012-07,ALL,ALL,Prioritization of Federal Resources and Interests,127
 2012-08,ALL,ALL,Prioritization of Federal Resources and Interests,164
 2012-09,ALL,ALL,Prioritization of Federal Resources and Interests,235
-2012-10,ALL,ALL,Prioritization of Federal Resources and Interests,162
+2012-10,ALL,ALL,Prioritization of Federal Resources and Interests,161
 2012-11,ALL,ALL,Prioritization of Federal Resources and Interests,154
 2012-12,ALL,ALL,Prioritization of Federal Resources and Interests,102
 2013-01,ALL,ALL,Prioritization of Federal Resources and Interests,278
@@ -2888,8 +2895,8 @@ ym,department,subagency,reason,declined
 2022-06,ALL,ALL,Prioritization of Federal Resources and Interests,242
 2022-07,ALL,ALL,Prioritization of Federal Resources and Interests,200
 2022-08,ALL,ALL,Prioritization of Federal Resources and Interests,266
-2022-09,ALL,ALL,Prioritization of Federal Resources and Interests,471
-2022-10,ALL,ALL,Prioritization of Federal Resources and Interests,174
+2022-09,ALL,ALL,Prioritization of Federal Resources and Interests,470
+2022-10,ALL,ALL,Prioritization of Federal Resources and Interests,175
 2022-11,ALL,ALL,Prioritization of Federal Resources and Interests,175
 2022-12,ALL,ALL,Prioritization of Federal Resources and Interests,145
 2023-01,ALL,ALL,Prioritization of Federal Resources and Interests,176
@@ -2908,7 +2915,7 @@ ym,department,subagency,reason,declined
 2024-02,ALL,ALL,Prioritization of Federal Resources and Interests,247
 2024-03,ALL,ALL,Prioritization of Federal Resources and Interests,333
 2024-04,ALL,ALL,Prioritization of Federal Resources and Interests,261
-2024-05,ALL,ALL,Prioritization of Federal Resources and Interests,247
+2024-05,ALL,ALL,Prioritization of Federal Resources and Interests,248
 2024-06,ALL,ALL,Prioritization of Federal Resources and Interests,152
 2024-07,ALL,ALL,Prioritization of Federal Resources and Interests,197
 2024-08,ALL,ALL,Prioritization of Federal Resources and Interests,206
@@ -2917,26 +2924,27 @@ ym,department,subagency,reason,declined
 2024-11,ALL,ALL,Prioritization of Federal Resources and Interests,88
 2024-12,ALL,ALL,Prioritization of Federal Resources and Interests,115
 2025-01,ALL,ALL,Prioritization of Federal Resources and Interests,160
-2025-02,ALL,ALL,Prioritization of Federal Resources and Interests,894
+2025-02,ALL,ALL,Prioritization of Federal Resources and Interests,893
 2025-03,ALL,ALL,Prioritization of Federal Resources and Interests,379
 2025-04,ALL,ALL,Prioritization of Federal Resources and Interests,232
 2025-05,ALL,ALL,Prioritization of Federal Resources and Interests,178
 2025-06,ALL,ALL,Prioritization of Federal Resources and Interests,174
 2025-07,ALL,ALL,Prioritization of Federal Resources and Interests,248
 2025-08,ALL,ALL,Prioritization of Federal Resources and Interests,218
-2025-09,ALL,ALL,Prioritization of Federal Resources and Interests,304
+2025-09,ALL,ALL,Prioritization of Federal Resources and Interests,303
 2025-10,ALL,ALL,Prioritization of Federal Resources and Interests,138
 2025-11,ALL,ALL,Prioritization of Federal Resources and Interests,108
 2025-12,ALL,ALL,Prioritization of Federal Resources and Interests,137
-2026-01,ALL,ALL,Prioritization of Federal Resources and Interests,167
+2026-01,ALL,ALL,Prioritization of Federal Resources and Interests,168
 2026-02,ALL,ALL,Prioritization of Federal Resources and Interests,207
 2026-03,ALL,ALL,Prioritization of Federal Resources and Interests,292
 2026-04,ALL,ALL,Prioritization of Federal Resources and Interests,153
 2026-05,ALL,ALL,Prioritization of Federal Resources and Interests,268
 2026-06,ALL,ALL,Prioritization of Federal Resources and Interests,115
-2026-07,ALL,ALL,Prioritization of Federal Resources and Interests,173
-2026-08,ALL,ALL,Prioritization of Federal Resources and Interests,228
-2026-09,ALL,ALL,Prioritization of Federal Resources and Interests,372
+2026-07,ALL,ALL,Prioritization of Federal Resources and Interests,174
+2026-08,ALL,ALL,Prioritization of Federal Resources and Interests,229
+2026-09,ALL,ALL,Prioritization of Federal Resources and Interests,388
+2026-10,ALL,ALL,Prioritization of Federal Resources and Interests,134
 1994-12,Agriculture,Forest Service,Alternative to Federal Prosecution,1
 1995-02,Agriculture,Forest Service,Alternative to Federal Prosecution,1
 1995-03,Agriculture,Forest Service,Alternative to Federal Prosecution,1
@@ -3572,6 +3580,7 @@ ym,department,subagency,reason,declined
 2026-05,Agriculture,Forest Service,Insufficient Evidence,3
 2026-08,Agriculture,Forest Service,Insufficient Evidence,1
 2026-09,Agriculture,Forest Service,Insufficient Evidence,8
+2026-10,Agriculture,Forest Service,Insufficient Evidence,1
 1994-11,Agriculture,Forest Service,Legally Barred,2
 1995-03,Agriculture,Forest Service,Legally Barred,1
 1995-05,Agriculture,Forest Service,Legally Barred,1
@@ -4781,6 +4790,7 @@ ym,department,subagency,reason,declined
 2026-07,Agriculture,Other Agriculture,Insufficient Evidence,2
 2026-08,Agriculture,Other Agriculture,Insufficient Evidence,3
 2026-09,Agriculture,Other Agriculture,Insufficient Evidence,7
+2026-10,Agriculture,Other Agriculture,Insufficient Evidence,1
 1994-11,Agriculture,Other Agriculture,Legally Barred,2
 1995-02,Agriculture,Other Agriculture,Legally Barred,1
 1995-06,Agriculture,Other Agriculture,Legally Barred,2
@@ -5783,6 +5793,7 @@ ym,department,subagency,reason,declined
 2026-07,Commerce,Other Commerce,Insufficient Evidence,6
 2026-08,Commerce,Other Commerce,Insufficient Evidence,6
 2026-09,Commerce,Other Commerce,Insufficient Evidence,12
+2026-10,Commerce,Other Commerce,Insufficient Evidence,1
 1995-06,Commerce,Other Commerce,Legally Barred,1
 1998-03,Commerce,Other Commerce,Legally Barred,1
 2001-08,Commerce,Other Commerce,Legally Barred,3
@@ -6281,6 +6292,7 @@ ym,department,subagency,reason,declined
 2026-06,DHS,CBP,Alternative to Federal Prosecution,1
 2026-07,DHS,CBP,Alternative to Federal Prosecution,2
 2026-09,DHS,CBP,Alternative to Federal Prosecution,1
+2026-10,DHS,CBP,Alternative to Federal Prosecution,1
 1994-10,DHS,CBP,Defendant Unavailable,9
 1994-11,DHS,CBP,Defendant Unavailable,5
 1994-12,DHS,CBP,Defendant Unavailable,2
@@ -6571,6 +6583,7 @@ ym,department,subagency,reason,declined
 2026-07,DHS,CBP,Defendant Unavailable,5
 2026-08,DHS,CBP,Defendant Unavailable,2
 2026-09,DHS,CBP,Defendant Unavailable,1
+2026-10,DHS,CBP,Defendant Unavailable,1
 1994-10,DHS,CBP,Insufficient Evidence,33
 1994-11,DHS,CBP,Insufficient Evidence,17
 1994-12,DHS,CBP,Insufficient Evidence,22
@@ -6951,10 +6964,11 @@ ym,department,subagency,reason,declined
 2026-03,DHS,CBP,Insufficient Evidence,43
 2026-04,DHS,CBP,Insufficient Evidence,63
 2026-05,DHS,CBP,Insufficient Evidence,23
-2026-06,DHS,CBP,Insufficient Evidence,41
+2026-06,DHS,CBP,Insufficient Evidence,42
 2026-07,DHS,CBP,Insufficient Evidence,34
-2026-08,DHS,CBP,Insufficient Evidence,23
-2026-09,DHS,CBP,Insufficient Evidence,31
+2026-08,DHS,CBP,Insufficient Evidence,26
+2026-09,DHS,CBP,Insufficient Evidence,42
+2026-10,DHS,CBP,Insufficient Evidence,19
 1994-10,DHS,CBP,Legally Barred,2
 1994-11,DHS,CBP,Legally Barred,3
 1994-12,DHS,CBP,Legally Barred,1
@@ -8349,8 +8363,9 @@ ym,department,subagency,reason,declined
 2026-05,DHS,CBP,Prioritization of Federal Resources and Interests,5
 2026-06,DHS,CBP,Prioritization of Federal Resources and Interests,2
 2026-07,DHS,CBP,Prioritization of Federal Resources and Interests,5
-2026-08,DHS,CBP,Prioritization of Federal Resources and Interests,6
-2026-09,DHS,CBP,Prioritization of Federal Resources and Interests,1
+2026-08,DHS,CBP,Prioritization of Federal Resources and Interests,7
+2026-09,DHS,CBP,Prioritization of Federal Resources and Interests,3
+2026-10,DHS,CBP,Prioritization of Federal Resources and Interests,4
 2008-03,DHS,Coast Guard,Alternative to Federal Prosecution,1
 2009-10,DHS,Coast Guard,Alternative to Federal Prosecution,1
 2010-11,DHS,Coast Guard,Alternative to Federal Prosecution,1
@@ -8580,7 +8595,8 @@ ym,department,subagency,reason,declined
 2026-05,DHS,Coast Guard,Insufficient Evidence,2
 2026-07,DHS,Coast Guard,Insufficient Evidence,2
 2026-08,DHS,Coast Guard,Insufficient Evidence,3
-2026-09,DHS,Coast Guard,Insufficient Evidence,3
+2026-09,DHS,Coast Guard,Insufficient Evidence,4
+2026-10,DHS,Coast Guard,Insufficient Evidence,1
 2004-03,DHS,Coast Guard,Legally Barred,1
 2005-03,DHS,Coast Guard,Legally Barred,1
 2007-06,DHS,Coast Guard,Legally Barred,1
@@ -9039,7 +9055,8 @@ ym,department,subagency,reason,declined
 2026-06,DHS,DHS-OIG,Insufficient Evidence,4
 2026-07,DHS,DHS-OIG,Insufficient Evidence,6
 2026-08,DHS,DHS-OIG,Insufficient Evidence,5
-2026-09,DHS,DHS-OIG,Insufficient Evidence,12
+2026-09,DHS,DHS-OIG,Insufficient Evidence,14
+2026-10,DHS,DHS-OIG,Insufficient Evidence,3
 2010-06,DHS,DHS-OIG,Legally Barred,1
 2012-06,DHS,DHS-OIG,Legally Barred,1
 2013-11,DHS,DHS-OIG,Legally Barred,1
@@ -9163,6 +9180,7 @@ ym,department,subagency,reason,declined
 2026-07,DHS,DHS-OIG,Matter Referred to Other Jurisdiction,1
 2026-08,DHS,DHS-OIG,Matter Referred to Other Jurisdiction,1
 2026-09,DHS,DHS-OIG,Matter Referred to Other Jurisdiction,2
+2026-10,DHS,DHS-OIG,Matter Referred to Other Jurisdiction,1
 2011-03,DHS,DHS-OIG,Non-Prosecution Agreement,1
 2011-06,DHS,DHS-OIG,Non-Prosecution Agreement,1
 2011-08,DHS,DHS-OIG,Non-Prosecution Agreement,1
@@ -9305,7 +9323,8 @@ ym,department,subagency,reason,declined
 2026-04,DHS,DHS-OIG,Prioritization of Federal Resources and Interests,3
 2026-07,DHS,DHS-OIG,Prioritization of Federal Resources and Interests,2
 2026-08,DHS,DHS-OIG,Prioritization of Federal Resources and Interests,1
-2026-09,DHS,DHS-OIG,Prioritization of Federal Resources and Interests,2
+2026-09,DHS,DHS-OIG,Prioritization of Federal Resources and Interests,3
+2026-10,DHS,DHS-OIG,Prioritization of Federal Resources and Interests,1
 2004-10,DHS,HSI,Alternative to Federal Prosecution,1
 2004-12,DHS,HSI,Alternative to Federal Prosecution,1
 2005-06,DHS,HSI,Alternative to Federal Prosecution,1
@@ -9374,6 +9393,7 @@ ym,department,subagency,reason,declined
 2026-07,DHS,HSI,Alternative to Federal Prosecution,2
 2026-08,DHS,HSI,Alternative to Federal Prosecution,6
 2026-09,DHS,HSI,Alternative to Federal Prosecution,6
+2026-10,DHS,HSI,Alternative to Federal Prosecution,5
 2002-01,DHS,HSI,Defendant Unavailable,1
 2002-09,DHS,HSI,Defendant Unavailable,6
 2002-10,DHS,HSI,Defendant Unavailable,6
@@ -9483,6 +9503,7 @@ ym,department,subagency,reason,declined
 2026-07,DHS,HSI,Defendant Unavailable,2
 2026-08,DHS,HSI,Defendant Unavailable,3
 2026-09,DHS,HSI,Defendant Unavailable,2
+2026-10,DHS,HSI,Defendant Unavailable,3
 1995-02,DHS,HSI,Insufficient Evidence,1
 1998-03,DHS,HSI,Insufficient Evidence,1
 2001-03,DHS,HSI,Insufficient Evidence,1
@@ -9746,9 +9767,10 @@ ym,department,subagency,reason,declined
 2026-04,DHS,HSI,Insufficient Evidence,31
 2026-05,DHS,HSI,Insufficient Evidence,14
 2026-06,DHS,HSI,Insufficient Evidence,21
-2026-07,DHS,HSI,Insufficient Evidence,36
-2026-08,DHS,HSI,Insufficient Evidence,50
-2026-09,DHS,HSI,Insufficient Evidence,71
+2026-07,DHS,HSI,Insufficient Evidence,37
+2026-08,DHS,HSI,Insufficient Evidence,51
+2026-09,DHS,HSI,Insufficient Evidence,72
+2026-10,DHS,HSI,Insufficient Evidence,38
 2003-03,DHS,HSI,Legally Barred,1
 2003-04,DHS,HSI,Legally Barred,1
 2003-12,DHS,HSI,Legally Barred,1
@@ -9828,6 +9850,7 @@ ym,department,subagency,reason,declined
 2026-05,DHS,HSI,Legally Barred,3
 2026-08,DHS,HSI,Legally Barred,1
 2026-09,DHS,HSI,Legally Barred,1
+2026-10,DHS,HSI,Legally Barred,5
 2003-09,DHS,HSI,Matter Referred to Other Jurisdiction,1
 2004-02,DHS,HSI,Matter Referred to Other Jurisdiction,1
 2004-08,DHS,HSI,Matter Referred to Other Jurisdiction,2
@@ -9961,8 +9984,9 @@ ym,department,subagency,reason,declined
 2026-05,DHS,HSI,Matter Referred to Other Jurisdiction,5
 2026-06,DHS,HSI,Matter Referred to Other Jurisdiction,2
 2026-07,DHS,HSI,Matter Referred to Other Jurisdiction,5
-2026-08,DHS,HSI,Matter Referred to Other Jurisdiction,7
+2026-08,DHS,HSI,Matter Referred to Other Jurisdiction,8
 2026-09,DHS,HSI,Matter Referred to Other Jurisdiction,9
+2026-10,DHS,HSI,Matter Referred to Other Jurisdiction,9
 1995-01,DHS,HSI,Non-Prosecution Agreement,1
 2002-04,DHS,HSI,Non-Prosecution Agreement,1
 2004-01,DHS,HSI,Non-Prosecution Agreement,1
@@ -10135,6 +10159,7 @@ ym,department,subagency,reason,declined
 2026-05,DHS,HSI,Other,3
 2026-07,DHS,HSI,Other,1
 2026-08,DHS,HSI,Other,1
+2026-10,DHS,HSI,Other,3
 2003-05,DHS,HSI,Prioritization of Federal Resources and Interests,1
 2004-08,DHS,HSI,Prioritization of Federal Resources and Interests,4
 2004-09,DHS,HSI,Prioritization of Federal Resources and Interests,1
@@ -10297,6 +10322,7 @@ ym,department,subagency,reason,declined
 2026-07,DHS,HSI,Prioritization of Federal Resources and Interests,3
 2026-08,DHS,HSI,Prioritization of Federal Resources and Interests,3
 2026-09,DHS,HSI,Prioritization of Federal Resources and Interests,15
+2026-10,DHS,HSI,Prioritization of Federal Resources and Interests,4
 2005-10,DHS,ICE,Alternative to Federal Prosecution,1
 2005-12,DHS,ICE,Alternative to Federal Prosecution,1
 2006-01,DHS,ICE,Alternative to Federal Prosecution,1
@@ -10502,9 +10528,10 @@ ym,department,subagency,reason,declined
 2026-04,DHS,ICE,Alternative to Federal Prosecution,3
 2026-05,DHS,ICE,Alternative to Federal Prosecution,6
 2026-06,DHS,ICE,Alternative to Federal Prosecution,1
-2026-07,DHS,ICE,Alternative to Federal Prosecution,4
+2026-07,DHS,ICE,Alternative to Federal Prosecution,5
 2026-08,DHS,ICE,Alternative to Federal Prosecution,3
-2026-09,DHS,ICE,Alternative to Federal Prosecution,10
+2026-09,DHS,ICE,Alternative to Federal Prosecution,9
+2026-10,DHS,ICE,Alternative to Federal Prosecution,2
 2001-01,DHS,ICE,Defendant Unavailable,1
 2003-03,DHS,ICE,Defendant Unavailable,1
 2003-05,DHS,ICE,Defendant Unavailable,1
@@ -10744,7 +10771,7 @@ ym,department,subagency,reason,declined
 2025-01,DHS,ICE,Defendant Unavailable,4
 2025-02,DHS,ICE,Defendant Unavailable,9
 2025-03,DHS,ICE,Defendant Unavailable,8
-2025-04,DHS,ICE,Defendant Unavailable,5
+2025-04,DHS,ICE,Defendant Unavailable,6
 2025-05,DHS,ICE,Defendant Unavailable,10
 2025-06,DHS,ICE,Defendant Unavailable,4
 2025-07,DHS,ICE,Defendant Unavailable,3
@@ -10760,8 +10787,9 @@ ym,department,subagency,reason,declined
 2026-05,DHS,ICE,Defendant Unavailable,4
 2026-06,DHS,ICE,Defendant Unavailable,3
 2026-07,DHS,ICE,Defendant Unavailable,7
-2026-08,DHS,ICE,Defendant Unavailable,11
-2026-09,DHS,ICE,Defendant Unavailable,13
+2026-08,DHS,ICE,Defendant Unavailable,12
+2026-09,DHS,ICE,Defendant Unavailable,14
+2026-10,DHS,ICE,Defendant Unavailable,6
 2001-05,DHS,ICE,Insufficient Evidence,1
 2003-03,DHS,ICE,Insufficient Evidence,1
 2003-04,DHS,ICE,Insufficient Evidence,1
@@ -11014,7 +11042,7 @@ ym,department,subagency,reason,declined
 2025-01,DHS,ICE,Insufficient Evidence,39
 2025-02,DHS,ICE,Insufficient Evidence,262
 2025-03,DHS,ICE,Insufficient Evidence,77
-2025-04,DHS,ICE,Insufficient Evidence,37
+2025-04,DHS,ICE,Insufficient Evidence,38
 2025-05,DHS,ICE,Insufficient Evidence,32
 2025-06,DHS,ICE,Insufficient Evidence,50
 2025-07,DHS,ICE,Insufficient Evidence,30
@@ -11025,13 +11053,14 @@ ym,department,subagency,reason,declined
 2025-12,DHS,ICE,Insufficient Evidence,26
 2026-01,DHS,ICE,Insufficient Evidence,39
 2026-02,DHS,ICE,Insufficient Evidence,42
-2026-03,DHS,ICE,Insufficient Evidence,125
+2026-03,DHS,ICE,Insufficient Evidence,124
 2026-04,DHS,ICE,Insufficient Evidence,79
 2026-05,DHS,ICE,Insufficient Evidence,37
 2026-06,DHS,ICE,Insufficient Evidence,30
 2026-07,DHS,ICE,Insufficient Evidence,71
-2026-08,DHS,ICE,Insufficient Evidence,64
-2026-09,DHS,ICE,Insufficient Evidence,128
+2026-08,DHS,ICE,Insufficient Evidence,66
+2026-09,DHS,ICE,Insufficient Evidence,133
+2026-10,DHS,ICE,Insufficient Evidence,42
 2001-03,DHS,ICE,Legally Barred,1
 2003-09,DHS,ICE,Legally Barred,1
 2004-11,DHS,ICE,Legally Barred,1
@@ -11521,6 +11550,7 @@ ym,department,subagency,reason,declined
 2026-07,DHS,ICE,Matter Referred to Other Jurisdiction,4
 2026-08,DHS,ICE,Matter Referred to Other Jurisdiction,6
 2026-09,DHS,ICE,Matter Referred to Other Jurisdiction,23
+2026-10,DHS,ICE,Matter Referred to Other Jurisdiction,5
 2003-03,DHS,ICE,Non-Prosecution Agreement,1
 2003-04,DHS,ICE,Non-Prosecution Agreement,6
 2003-05,DHS,ICE,Non-Prosecution Agreement,1
@@ -11865,6 +11895,7 @@ ym,department,subagency,reason,declined
 2026-04,DHS,ICE,Other,2
 2026-07,DHS,ICE,Other,2
 2026-09,DHS,ICE,Other,3
+2026-10,DHS,ICE,Other,2
 2002-01,DHS,ICE,Prioritization of Federal Resources and Interests,1
 2005-01,DHS,ICE,Prioritization of Federal Resources and Interests,5
 2005-02,DHS,ICE,Prioritization of Federal Resources and Interests,1
@@ -12097,7 +12128,7 @@ ym,department,subagency,reason,declined
 2024-02,DHS,ICE,Prioritization of Federal Resources and Interests,11
 2024-03,DHS,ICE,Prioritization of Federal Resources and Interests,13
 2024-04,DHS,ICE,Prioritization of Federal Resources and Interests,8
-2024-05,DHS,ICE,Prioritization of Federal Resources and Interests,7
+2024-05,DHS,ICE,Prioritization of Federal Resources and Interests,8
 2024-06,DHS,ICE,Prioritization of Federal Resources and Interests,6
 2024-07,DHS,ICE,Prioritization of Federal Resources and Interests,6
 2024-08,DHS,ICE,Prioritization of Federal Resources and Interests,11
@@ -12125,7 +12156,8 @@ ym,department,subagency,reason,declined
 2026-06,DHS,ICE,Prioritization of Federal Resources and Interests,4
 2026-07,DHS,ICE,Prioritization of Federal Resources and Interests,9
 2026-08,DHS,ICE,Prioritization of Federal Resources and Interests,7
-2026-09,DHS,ICE,Prioritization of Federal Resources and Interests,20
+2026-09,DHS,ICE,Prioritization of Federal Resources and Interests,22
+2026-10,DHS,ICE,Prioritization of Federal Resources and Interests,2
 1995-12,DHS,Other DHS,Alternative to Federal Prosecution,1
 2005-01,DHS,Other DHS,Alternative to Federal Prosecution,4
 2005-03,DHS,Other DHS,Alternative to Federal Prosecution,2
@@ -12464,7 +12496,7 @@ ym,department,subagency,reason,declined
 2026-06,DHS,Other DHS,Defendant Unavailable,1
 2026-07,DHS,Other DHS,Defendant Unavailable,1
 2026-08,DHS,Other DHS,Defendant Unavailable,2
-2026-09,DHS,Other DHS,Defendant Unavailable,5
+2026-09,DHS,Other DHS,Defendant Unavailable,6
 2004-09,DHS,Other DHS,Insufficient Evidence,2
 2004-10,DHS,Other DHS,Insufficient Evidence,2
 2004-11,DHS,Other DHS,Insufficient Evidence,2
@@ -12711,7 +12743,7 @@ ym,department,subagency,reason,declined
 2025-03,DHS,Other DHS,Insufficient Evidence,105
 2025-04,DHS,Other DHS,Insufficient Evidence,33
 2025-05,DHS,Other DHS,Insufficient Evidence,26
-2025-06,DHS,Other DHS,Insufficient Evidence,49
+2025-06,DHS,Other DHS,Insufficient Evidence,50
 2025-07,DHS,Other DHS,Insufficient Evidence,37
 2025-08,DHS,Other DHS,Insufficient Evidence,49
 2025-09,DHS,Other DHS,Insufficient Evidence,108
@@ -12724,9 +12756,10 @@ ym,department,subagency,reason,declined
 2026-04,DHS,Other DHS,Insufficient Evidence,40
 2026-05,DHS,Other DHS,Insufficient Evidence,34
 2026-06,DHS,Other DHS,Insufficient Evidence,18
-2026-07,DHS,Other DHS,Insufficient Evidence,51
-2026-08,DHS,Other DHS,Insufficient Evidence,67
-2026-09,DHS,Other DHS,Insufficient Evidence,136
+2026-07,DHS,Other DHS,Insufficient Evidence,52
+2026-08,DHS,Other DHS,Insufficient Evidence,68
+2026-09,DHS,Other DHS,Insufficient Evidence,146
+2026-10,DHS,Other DHS,Insufficient Evidence,20
 2005-03,DHS,Other DHS,Legally Barred,1
 2005-05,DHS,Other DHS,Legally Barred,1
 2006-01,DHS,Other DHS,Legally Barred,1
@@ -12847,6 +12880,7 @@ ym,department,subagency,reason,declined
 2026-04,DHS,Other DHS,Legally Barred,1
 2026-05,DHS,Other DHS,Legally Barred,1
 2026-09,DHS,Other DHS,Legally Barred,2
+2026-10,DHS,Other DHS,Legally Barred,1
 2004-09,DHS,Other DHS,Matter Referred to Other Jurisdiction,1
 2004-10,DHS,Other DHS,Matter Referred to Other Jurisdiction,1
 2005-08,DHS,Other DHS,Matter Referred to Other Jurisdiction,2
@@ -13047,7 +13081,8 @@ ym,department,subagency,reason,declined
 2026-06,DHS,Other DHS,Matter Referred to Other Jurisdiction,6
 2026-07,DHS,Other DHS,Matter Referred to Other Jurisdiction,1
 2026-08,DHS,Other DHS,Matter Referred to Other Jurisdiction,6
-2026-09,DHS,Other DHS,Matter Referred to Other Jurisdiction,12
+2026-09,DHS,Other DHS,Matter Referred to Other Jurisdiction,13
+2026-10,DHS,Other DHS,Matter Referred to Other Jurisdiction,5
 2004-10,DHS,Other DHS,Non-Prosecution Agreement,2
 2004-11,DHS,Other DHS,Non-Prosecution Agreement,1
 2004-12,DHS,Other DHS,Non-Prosecution Agreement,1
@@ -13272,6 +13307,7 @@ ym,department,subagency,reason,declined
 2025-10,DHS,Other DHS,Other,1
 2025-12,DHS,Other DHS,Other,1
 2026-09,DHS,Other DHS,Other,2
+2026-10,DHS,Other DHS,Other,1
 2002-07,DHS,Other DHS,Prioritization of Federal Resources and Interests,1
 2003-04,DHS,Other DHS,Prioritization of Federal Resources and Interests,1
 2005-01,DHS,Other DHS,Prioritization of Federal Resources and Interests,1
@@ -13497,6 +13533,7 @@ ym,department,subagency,reason,declined
 2026-07,DHS,Other DHS,Prioritization of Federal Resources and Interests,6
 2026-08,DHS,Other DHS,Prioritization of Federal Resources and Interests,6
 2026-09,DHS,Other DHS,Prioritization of Federal Resources and Interests,9
+2026-10,DHS,Other DHS,Prioritization of Federal Resources and Interests,4
 1994-10,DHS,Secret Service,Alternative to Federal Prosecution,9
 1994-11,DHS,Secret Service,Alternative to Federal Prosecution,15
 1994-12,DHS,Secret Service,Alternative to Federal Prosecution,16
@@ -13851,7 +13888,8 @@ ym,department,subagency,reason,declined
 2026-05,DHS,Secret Service,Alternative to Federal Prosecution,1
 2026-06,DHS,Secret Service,Alternative to Federal Prosecution,2
 2026-08,DHS,Secret Service,Alternative to Federal Prosecution,1
-2026-09,DHS,Secret Service,Alternative to Federal Prosecution,11
+2026-09,DHS,Secret Service,Alternative to Federal Prosecution,12
+2026-10,DHS,Secret Service,Alternative to Federal Prosecution,2
 1994-10,DHS,Secret Service,Defendant Unavailable,53
 1994-11,DHS,Secret Service,Defendant Unavailable,48
 1994-12,DHS,Secret Service,Defendant Unavailable,55
@@ -14494,7 +14532,7 @@ ym,department,subagency,reason,declined
 2021-06,DHS,Secret Service,Insufficient Evidence,19
 2021-07,DHS,Secret Service,Insufficient Evidence,43
 2021-08,DHS,Secret Service,Insufficient Evidence,37
-2021-09,DHS,Secret Service,Insufficient Evidence,66
+2021-09,DHS,Secret Service,Insufficient Evidence,67
 2021-10,DHS,Secret Service,Insufficient Evidence,20
 2021-11,DHS,Secret Service,Insufficient Evidence,24
 2021-12,DHS,Secret Service,Insufficient Evidence,23
@@ -14538,7 +14576,7 @@ ym,department,subagency,reason,declined
 2025-02,DHS,Secret Service,Insufficient Evidence,194
 2025-03,DHS,Secret Service,Insufficient Evidence,75
 2025-04,DHS,Secret Service,Insufficient Evidence,34
-2025-05,DHS,Secret Service,Insufficient Evidence,12
+2025-05,DHS,Secret Service,Insufficient Evidence,13
 2025-06,DHS,Secret Service,Insufficient Evidence,19
 2025-07,DHS,Secret Service,Insufficient Evidence,29
 2025-08,DHS,Secret Service,Insufficient Evidence,33
@@ -14554,7 +14592,8 @@ ym,department,subagency,reason,declined
 2026-06,DHS,Secret Service,Insufficient Evidence,16
 2026-07,DHS,Secret Service,Insufficient Evidence,32
 2026-08,DHS,Secret Service,Insufficient Evidence,31
-2026-09,DHS,Secret Service,Insufficient Evidence,79
+2026-09,DHS,Secret Service,Insufficient Evidence,80
+2026-10,DHS,Secret Service,Insufficient Evidence,19
 1994-10,DHS,Secret Service,Legally Barred,1
 1994-12,DHS,Secret Service,Legally Barred,1
 1995-01,DHS,Secret Service,Legally Barred,1
@@ -14825,6 +14864,7 @@ ym,department,subagency,reason,declined
 2026-05,DHS,Secret Service,Legally Barred,1
 2026-06,DHS,Secret Service,Legally Barred,1
 2026-09,DHS,Secret Service,Legally Barred,3
+2026-10,DHS,Secret Service,Legally Barred,2
 1994-10,DHS,Secret Service,Matter Referred to Other Jurisdiction,44
 1994-11,DHS,Secret Service,Matter Referred to Other Jurisdiction,33
 1994-12,DHS,Secret Service,Matter Referred to Other Jurisdiction,26
@@ -15206,6 +15246,7 @@ ym,department,subagency,reason,declined
 2026-07,DHS,Secret Service,Matter Referred to Other Jurisdiction,3
 2026-08,DHS,Secret Service,Matter Referred to Other Jurisdiction,1
 2026-09,DHS,Secret Service,Matter Referred to Other Jurisdiction,3
+2026-10,DHS,Secret Service,Matter Referred to Other Jurisdiction,1
 1994-10,DHS,Secret Service,Non-Prosecution Agreement,20
 1994-11,DHS,Secret Service,Non-Prosecution Agreement,11
 1994-12,DHS,Secret Service,Non-Prosecution Agreement,11
@@ -16094,6 +16135,7 @@ ym,department,subagency,reason,declined
 2026-07,DHS,Secret Service,Prioritization of Federal Resources and Interests,1
 2026-08,DHS,Secret Service,Prioritization of Federal Resources and Interests,6
 2026-09,DHS,Secret Service,Prioritization of Federal Resources and Interests,7
+2026-10,DHS,Secret Service,Prioritization of Federal Resources and Interests,2
 2007-01,DHS,TSA,Alternative to Federal Prosecution,1
 2008-10,DHS,TSA,Alternative to Federal Prosecution,1
 2010-02,DHS,TSA,Alternative to Federal Prosecution,1
@@ -16270,6 +16312,7 @@ ym,department,subagency,reason,declined
 2026-04,DHS,TSA,Insufficient Evidence,1
 2026-06,DHS,TSA,Insufficient Evidence,1
 2026-09,DHS,TSA,Insufficient Evidence,1
+2026-10,DHS,TSA,Insufficient Evidence,1
 2012-03,DHS,TSA,Legally Barred,1
 2013-12,DHS,TSA,Legally Barred,1
 2016-08,DHS,TSA,Legally Barred,1
@@ -16807,9 +16850,10 @@ ym,department,subagency,reason,declined
 2026-04,DOJ,ATF,Alternative to Federal Prosecution,34
 2026-05,DOJ,ATF,Alternative to Federal Prosecution,29
 2026-06,DOJ,ATF,Alternative to Federal Prosecution,21
-2026-07,DOJ,ATF,Alternative to Federal Prosecution,21
-2026-08,DOJ,ATF,Alternative to Federal Prosecution,25
-2026-09,DOJ,ATF,Alternative to Federal Prosecution,72
+2026-07,DOJ,ATF,Alternative to Federal Prosecution,22
+2026-08,DOJ,ATF,Alternative to Federal Prosecution,26
+2026-09,DOJ,ATF,Alternative to Federal Prosecution,75
+2026-10,DOJ,ATF,Alternative to Federal Prosecution,56
 1994-10,DOJ,ATF,Defendant Unavailable,40
 1994-11,DOJ,ATF,Defendant Unavailable,48
 1994-12,DOJ,ATF,Defendant Unavailable,46
@@ -17179,6 +17223,7 @@ ym,department,subagency,reason,declined
 2026-07,DOJ,ATF,Defendant Unavailable,4
 2026-08,DOJ,ATF,Defendant Unavailable,2
 2026-09,DOJ,ATF,Defendant Unavailable,5
+2026-10,DOJ,ATF,Defendant Unavailable,7
 1994-10,DOJ,ATF,Insufficient Evidence,43
 1994-11,DOJ,ATF,Insufficient Evidence,49
 1994-12,DOJ,ATF,Insufficient Evidence,52
@@ -17543,7 +17588,7 @@ ym,department,subagency,reason,declined
 2024-11,DOJ,ATF,Insufficient Evidence,77
 2024-12,DOJ,ATF,Insufficient Evidence,70
 2025-01,DOJ,ATF,Insufficient Evidence,104
-2025-02,DOJ,ATF,Insufficient Evidence,493
+2025-02,DOJ,ATF,Insufficient Evidence,494
 2025-03,DOJ,ATF,Insufficient Evidence,237
 2025-04,DOJ,ATF,Insufficient Evidence,103
 2025-05,DOJ,ATF,Insufficient Evidence,79
@@ -17560,9 +17605,10 @@ ym,department,subagency,reason,declined
 2026-04,DOJ,ATF,Insufficient Evidence,132
 2026-05,DOJ,ATF,Insufficient Evidence,117
 2026-06,DOJ,ATF,Insufficient Evidence,73
-2026-07,DOJ,ATF,Insufficient Evidence,106
-2026-08,DOJ,ATF,Insufficient Evidence,139
-2026-09,DOJ,ATF,Insufficient Evidence,305
+2026-07,DOJ,ATF,Insufficient Evidence,110
+2026-08,DOJ,ATF,Insufficient Evidence,143
+2026-09,DOJ,ATF,Insufficient Evidence,312
+2026-10,DOJ,ATF,Insufficient Evidence,109
 1994-10,DOJ,ATF,Legally Barred,1
 1994-11,DOJ,ATF,Legally Barred,3
 1994-12,DOJ,ATF,Legally Barred,3
@@ -17913,6 +17959,7 @@ ym,department,subagency,reason,declined
 2026-07,DOJ,ATF,Legally Barred,3
 2026-08,DOJ,ATF,Legally Barred,5
 2026-09,DOJ,ATF,Legally Barred,6
+2026-10,DOJ,ATF,Legally Barred,5
 1994-10,DOJ,ATF,Matter Referred to Other Jurisdiction,9
 1994-11,DOJ,ATF,Matter Referred to Other Jurisdiction,9
 1994-12,DOJ,ATF,Matter Referred to Other Jurisdiction,6
@@ -18264,7 +18311,7 @@ ym,department,subagency,reason,declined
 2024-03,DOJ,ATF,Matter Referred to Other Jurisdiction,69
 2024-04,DOJ,ATF,Matter Referred to Other Jurisdiction,58
 2024-05,DOJ,ATF,Matter Referred to Other Jurisdiction,39
-2024-06,DOJ,ATF,Matter Referred to Other Jurisdiction,46
+2024-06,DOJ,ATF,Matter Referred to Other Jurisdiction,47
 2024-07,DOJ,ATF,Matter Referred to Other Jurisdiction,30
 2024-08,DOJ,ATF,Matter Referred to Other Jurisdiction,59
 2024-09,DOJ,ATF,Matter Referred to Other Jurisdiction,66
@@ -18289,9 +18336,10 @@ ym,department,subagency,reason,declined
 2026-04,DOJ,ATF,Matter Referred to Other Jurisdiction,26
 2026-05,DOJ,ATF,Matter Referred to Other Jurisdiction,30
 2026-06,DOJ,ATF,Matter Referred to Other Jurisdiction,22
-2026-07,DOJ,ATF,Matter Referred to Other Jurisdiction,27
-2026-08,DOJ,ATF,Matter Referred to Other Jurisdiction,17
-2026-09,DOJ,ATF,Matter Referred to Other Jurisdiction,55
+2026-07,DOJ,ATF,Matter Referred to Other Jurisdiction,29
+2026-08,DOJ,ATF,Matter Referred to Other Jurisdiction,19
+2026-09,DOJ,ATF,Matter Referred to Other Jurisdiction,56
+2026-10,DOJ,ATF,Matter Referred to Other Jurisdiction,41
 1994-10,DOJ,ATF,Non-Prosecution Agreement,11
 1994-11,DOJ,ATF,Non-Prosecution Agreement,14
 1994-12,DOJ,ATF,Non-Prosecution Agreement,12
@@ -18893,6 +18941,7 @@ ym,department,subagency,reason,declined
 2026-07,DOJ,ATF,Other,7
 2026-08,DOJ,ATF,Other,4
 2026-09,DOJ,ATF,Other,5
+2026-10,DOJ,ATF,Other,2
 1994-10,DOJ,ATF,Prioritization of Federal Resources and Interests,9
 1994-11,DOJ,ATF,Prioritization of Federal Resources and Interests,8
 1994-12,DOJ,ATF,Prioritization of Federal Resources and Interests,7
@@ -19277,6 +19326,7 @@ ym,department,subagency,reason,declined
 2026-07,DOJ,ATF,Prioritization of Federal Resources and Interests,31
 2026-08,DOJ,ATF,Prioritization of Federal Resources and Interests,29
 2026-09,DOJ,ATF,Prioritization of Federal Resources and Interests,50
+2026-10,DOJ,ATF,Prioritization of Federal Resources and Interests,15
 1994-12,DOJ,DEA,Alternative to Federal Prosecution,1
 1995-01,DOJ,DEA,Alternative to Federal Prosecution,2
 1995-02,DOJ,DEA,Alternative to Federal Prosecution,1
@@ -19556,7 +19606,7 @@ ym,department,subagency,reason,declined
 2024-05,DOJ,DEA,Alternative to Federal Prosecution,8
 2024-06,DOJ,DEA,Alternative to Federal Prosecution,10
 2024-07,DOJ,DEA,Alternative to Federal Prosecution,6
-2024-08,DOJ,DEA,Alternative to Federal Prosecution,14
+2024-08,DOJ,DEA,Alternative to Federal Prosecution,15
 2024-09,DOJ,DEA,Alternative to Federal Prosecution,23
 2024-10,DOJ,DEA,Alternative to Federal Prosecution,8
 2024-11,DOJ,DEA,Alternative to Federal Prosecution,9
@@ -19581,7 +19631,8 @@ ym,department,subagency,reason,declined
 2026-06,DOJ,DEA,Alternative to Federal Prosecution,6
 2026-07,DOJ,DEA,Alternative to Federal Prosecution,17
 2026-08,DOJ,DEA,Alternative to Federal Prosecution,9
-2026-09,DOJ,DEA,Alternative to Federal Prosecution,20
+2026-09,DOJ,DEA,Alternative to Federal Prosecution,21
+2026-10,DOJ,DEA,Alternative to Federal Prosecution,20
 1994-10,DOJ,DEA,Defendant Unavailable,25
 1994-11,DOJ,DEA,Defendant Unavailable,25
 1994-12,DOJ,DEA,Defendant Unavailable,32
@@ -19946,6 +19997,7 @@ ym,department,subagency,reason,declined
 2026-07,DOJ,DEA,Defendant Unavailable,1
 2026-08,DOJ,DEA,Defendant Unavailable,4
 2026-09,DOJ,DEA,Defendant Unavailable,6
+2026-10,DOJ,DEA,Defendant Unavailable,2
 1994-10,DOJ,DEA,Insufficient Evidence,46
 1994-11,DOJ,DEA,Insufficient Evidence,44
 1994-12,DOJ,DEA,Insufficient Evidence,31
@@ -20321,15 +20373,16 @@ ym,department,subagency,reason,declined
 2025-10,DOJ,DEA,Insufficient Evidence,59
 2025-11,DOJ,DEA,Insufficient Evidence,55
 2025-12,DOJ,DEA,Insufficient Evidence,36
-2026-01,DOJ,DEA,Insufficient Evidence,36
+2026-01,DOJ,DEA,Insufficient Evidence,37
 2026-02,DOJ,DEA,Insufficient Evidence,86
 2026-03,DOJ,DEA,Insufficient Evidence,196
-2026-04,DOJ,DEA,Insufficient Evidence,70
+2026-04,DOJ,DEA,Insufficient Evidence,71
 2026-05,DOJ,DEA,Insufficient Evidence,67
 2026-06,DOJ,DEA,Insufficient Evidence,47
 2026-07,DOJ,DEA,Insufficient Evidence,91
-2026-08,DOJ,DEA,Insufficient Evidence,118
-2026-09,DOJ,DEA,Insufficient Evidence,284
+2026-08,DOJ,DEA,Insufficient Evidence,120
+2026-09,DOJ,DEA,Insufficient Evidence,286
+2026-10,DOJ,DEA,Insufficient Evidence,71
 1994-10,DOJ,DEA,Legally Barred,1
 1994-12,DOJ,DEA,Legally Barred,2
 1995-01,DOJ,DEA,Legally Barred,2
@@ -20983,7 +21036,7 @@ ym,department,subagency,reason,declined
 2024-07,DOJ,DEA,Matter Referred to Other Jurisdiction,16
 2024-08,DOJ,DEA,Matter Referred to Other Jurisdiction,21
 2024-09,DOJ,DEA,Matter Referred to Other Jurisdiction,28
-2024-10,DOJ,DEA,Matter Referred to Other Jurisdiction,15
+2024-10,DOJ,DEA,Matter Referred to Other Jurisdiction,17
 2024-11,DOJ,DEA,Matter Referred to Other Jurisdiction,9
 2024-12,DOJ,DEA,Matter Referred to Other Jurisdiction,12
 2025-01,DOJ,DEA,Matter Referred to Other Jurisdiction,11
@@ -20995,7 +21048,7 @@ ym,department,subagency,reason,declined
 2025-07,DOJ,DEA,Matter Referred to Other Jurisdiction,14
 2025-08,DOJ,DEA,Matter Referred to Other Jurisdiction,14
 2025-09,DOJ,DEA,Matter Referred to Other Jurisdiction,27
-2025-10,DOJ,DEA,Matter Referred to Other Jurisdiction,7
+2025-10,DOJ,DEA,Matter Referred to Other Jurisdiction,6
 2025-11,DOJ,DEA,Matter Referred to Other Jurisdiction,6
 2025-12,DOJ,DEA,Matter Referred to Other Jurisdiction,12
 2026-01,DOJ,DEA,Matter Referred to Other Jurisdiction,12
@@ -21007,6 +21060,7 @@ ym,department,subagency,reason,declined
 2026-07,DOJ,DEA,Matter Referred to Other Jurisdiction,17
 2026-08,DOJ,DEA,Matter Referred to Other Jurisdiction,13
 2026-09,DOJ,DEA,Matter Referred to Other Jurisdiction,47
+2026-10,DOJ,DEA,Matter Referred to Other Jurisdiction,12
 1994-10,DOJ,DEA,Non-Prosecution Agreement,7
 1994-11,DOJ,DEA,Non-Prosecution Agreement,6
 1994-12,DOJ,DEA,Non-Prosecution Agreement,10
@@ -21597,6 +21651,7 @@ ym,department,subagency,reason,declined
 2026-07,DOJ,DEA,Other,1
 2026-08,DOJ,DEA,Other,4
 2026-09,DOJ,DEA,Other,3
+2026-10,DOJ,DEA,Other,1
 1994-10,DOJ,DEA,Prioritization of Federal Resources and Interests,5
 1994-11,DOJ,DEA,Prioritization of Federal Resources and Interests,5
 1994-12,DOJ,DEA,Prioritization of Federal Resources and Interests,3
@@ -21972,7 +22027,7 @@ ym,department,subagency,reason,declined
 2025-10,DOJ,DEA,Prioritization of Federal Resources and Interests,8
 2025-11,DOJ,DEA,Prioritization of Federal Resources and Interests,16
 2025-12,DOJ,DEA,Prioritization of Federal Resources and Interests,14
-2026-01,DOJ,DEA,Prioritization of Federal Resources and Interests,7
+2026-01,DOJ,DEA,Prioritization of Federal Resources and Interests,8
 2026-02,DOJ,DEA,Prioritization of Federal Resources and Interests,10
 2026-03,DOJ,DEA,Prioritization of Federal Resources and Interests,27
 2026-04,DOJ,DEA,Prioritization of Federal Resources and Interests,7
@@ -21980,7 +22035,8 @@ ym,department,subagency,reason,declined
 2026-06,DOJ,DEA,Prioritization of Federal Resources and Interests,10
 2026-07,DOJ,DEA,Prioritization of Federal Resources and Interests,12
 2026-08,DOJ,DEA,Prioritization of Federal Resources and Interests,17
-2026-09,DOJ,DEA,Prioritization of Federal Resources and Interests,24
+2026-09,DOJ,DEA,Prioritization of Federal Resources and Interests,25
+2026-10,DOJ,DEA,Prioritization of Federal Resources and Interests,12
 1994-10,DOJ,FBI,Alternative to Federal Prosecution,27
 1994-11,DOJ,FBI,Alternative to Federal Prosecution,28
 1994-12,DOJ,FBI,Alternative to Federal Prosecution,46
@@ -22350,7 +22406,7 @@ ym,department,subagency,reason,declined
 2025-04,DOJ,FBI,Alternative to Federal Prosecution,40
 2025-05,DOJ,FBI,Alternative to Federal Prosecution,34
 2025-06,DOJ,FBI,Alternative to Federal Prosecution,48
-2025-07,DOJ,FBI,Alternative to Federal Prosecution,44
+2025-07,DOJ,FBI,Alternative to Federal Prosecution,43
 2025-08,DOJ,FBI,Alternative to Federal Prosecution,49
 2025-09,DOJ,FBI,Alternative to Federal Prosecution,60
 2025-10,DOJ,FBI,Alternative to Federal Prosecution,22
@@ -22363,8 +22419,9 @@ ym,department,subagency,reason,declined
 2026-05,DOJ,FBI,Alternative to Federal Prosecution,32
 2026-06,DOJ,FBI,Alternative to Federal Prosecution,30
 2026-07,DOJ,FBI,Alternative to Federal Prosecution,32
-2026-08,DOJ,FBI,Alternative to Federal Prosecution,55
-2026-09,DOJ,FBI,Alternative to Federal Prosecution,92
+2026-08,DOJ,FBI,Alternative to Federal Prosecution,57
+2026-09,DOJ,FBI,Alternative to Federal Prosecution,97
+2026-10,DOJ,FBI,Alternative to Federal Prosecution,30
 1994-10,DOJ,FBI,Defendant Unavailable,287
 1994-11,DOJ,FBI,Defendant Unavailable,269
 1994-12,DOJ,FBI,Defendant Unavailable,252
@@ -22730,11 +22787,11 @@ ym,department,subagency,reason,declined
 2024-12,DOJ,FBI,Defendant Unavailable,15
 2025-01,DOJ,FBI,Defendant Unavailable,11
 2025-02,DOJ,FBI,Defendant Unavailable,51
-2025-03,DOJ,FBI,Defendant Unavailable,20
+2025-03,DOJ,FBI,Defendant Unavailable,22
 2025-04,DOJ,FBI,Defendant Unavailable,11
 2025-05,DOJ,FBI,Defendant Unavailable,8
 2025-06,DOJ,FBI,Defendant Unavailable,10
-2025-07,DOJ,FBI,Defendant Unavailable,13
+2025-07,DOJ,FBI,Defendant Unavailable,14
 2025-08,DOJ,FBI,Defendant Unavailable,17
 2025-09,DOJ,FBI,Defendant Unavailable,25
 2025-10,DOJ,FBI,Defendant Unavailable,10
@@ -22748,7 +22805,8 @@ ym,department,subagency,reason,declined
 2026-06,DOJ,FBI,Defendant Unavailable,15
 2026-07,DOJ,FBI,Defendant Unavailable,14
 2026-08,DOJ,FBI,Defendant Unavailable,16
-2026-09,DOJ,FBI,Defendant Unavailable,28
+2026-09,DOJ,FBI,Defendant Unavailable,31
+2026-10,DOJ,FBI,Defendant Unavailable,11
 1994-10,DOJ,FBI,Insufficient Evidence,509
 1994-11,DOJ,FBI,Insufficient Evidence,544
 1994-12,DOJ,FBI,Insufficient Evidence,469
@@ -23071,13 +23129,13 @@ ym,department,subagency,reason,declined
 2021-05,DOJ,FBI,Insufficient Evidence,316
 2021-06,DOJ,FBI,Insufficient Evidence,297
 2021-07,DOJ,FBI,Insufficient Evidence,411
-2021-08,DOJ,FBI,Insufficient Evidence,523
+2021-08,DOJ,FBI,Insufficient Evidence,524
 2021-09,DOJ,FBI,Insufficient Evidence,934
 2021-10,DOJ,FBI,Insufficient Evidence,374
 2021-11,DOJ,FBI,Insufficient Evidence,297
 2021-12,DOJ,FBI,Insufficient Evidence,278
 2022-01,DOJ,FBI,Insufficient Evidence,365
-2022-02,DOJ,FBI,Insufficient Evidence,585
+2022-02,DOJ,FBI,Insufficient Evidence,584
 2022-03,DOJ,FBI,Insufficient Evidence,1054
 2022-04,DOJ,FBI,Insufficient Evidence,382
 2022-05,DOJ,FBI,Insufficient Evidence,340
@@ -23107,32 +23165,33 @@ ym,department,subagency,reason,declined
 2024-05,DOJ,FBI,Insufficient Evidence,403
 2024-06,DOJ,FBI,Insufficient Evidence,297
 2024-07,DOJ,FBI,Insufficient Evidence,422
-2024-08,DOJ,FBI,Insufficient Evidence,510
-2024-09,DOJ,FBI,Insufficient Evidence,1014
+2024-08,DOJ,FBI,Insufficient Evidence,509
+2024-09,DOJ,FBI,Insufficient Evidence,1015
 2024-10,DOJ,FBI,Insufficient Evidence,447
 2024-11,DOJ,FBI,Insufficient Evidence,229
 2024-12,DOJ,FBI,Insufficient Evidence,274
-2025-01,DOJ,FBI,Insufficient Evidence,374
-2025-02,DOJ,FBI,Insufficient Evidence,2509
+2025-01,DOJ,FBI,Insufficient Evidence,375
+2025-02,DOJ,FBI,Insufficient Evidence,2511
 2025-03,DOJ,FBI,Insufficient Evidence,892
 2025-04,DOJ,FBI,Insufficient Evidence,360
-2025-05,DOJ,FBI,Insufficient Evidence,371
+2025-05,DOJ,FBI,Insufficient Evidence,370
 2025-06,DOJ,FBI,Insufficient Evidence,313
-2025-07,DOJ,FBI,Insufficient Evidence,399
+2025-07,DOJ,FBI,Insufficient Evidence,404
 2025-08,DOJ,FBI,Insufficient Evidence,419
 2025-09,DOJ,FBI,Insufficient Evidence,944
 2025-10,DOJ,FBI,Insufficient Evidence,381
-2025-11,DOJ,FBI,Insufficient Evidence,293
+2025-11,DOJ,FBI,Insufficient Evidence,294
 2025-12,DOJ,FBI,Insufficient Evidence,353
-2026-01,DOJ,FBI,Insufficient Evidence,334
-2026-02,DOJ,FBI,Insufficient Evidence,437
+2026-01,DOJ,FBI,Insufficient Evidence,335
+2026-02,DOJ,FBI,Insufficient Evidence,438
 2026-03,DOJ,FBI,Insufficient Evidence,884
 2026-04,DOJ,FBI,Insufficient Evidence,427
-2026-05,DOJ,FBI,Insufficient Evidence,358
-2026-06,DOJ,FBI,Insufficient Evidence,297
-2026-07,DOJ,FBI,Insufficient Evidence,489
-2026-08,DOJ,FBI,Insufficient Evidence,636
-2026-09,DOJ,FBI,Insufficient Evidence,1259
+2026-05,DOJ,FBI,Insufficient Evidence,362
+2026-06,DOJ,FBI,Insufficient Evidence,299
+2026-07,DOJ,FBI,Insufficient Evidence,491
+2026-08,DOJ,FBI,Insufficient Evidence,643
+2026-09,DOJ,FBI,Insufficient Evidence,1314
+2026-10,DOJ,FBI,Insufficient Evidence,411
 1994-10,DOJ,FBI,Legally Barred,21
 1994-11,DOJ,FBI,Legally Barred,20
 1994-12,DOJ,FBI,Legally Barred,15
@@ -23510,13 +23569,14 @@ ym,department,subagency,reason,declined
 2025-12,DOJ,FBI,Legally Barred,9
 2026-01,DOJ,FBI,Legally Barred,13
 2026-02,DOJ,FBI,Legally Barred,10
-2026-03,DOJ,FBI,Legally Barred,19
+2026-03,DOJ,FBI,Legally Barred,20
 2026-04,DOJ,FBI,Legally Barred,11
 2026-05,DOJ,FBI,Legally Barred,16
 2026-06,DOJ,FBI,Legally Barred,9
 2026-07,DOJ,FBI,Legally Barred,10
 2026-08,DOJ,FBI,Legally Barred,16
-2026-09,DOJ,FBI,Legally Barred,19
+2026-09,DOJ,FBI,Legally Barred,20
+2026-10,DOJ,FBI,Legally Barred,18
 1994-10,DOJ,FBI,Matter Referred to Other Jurisdiction,333
 1994-11,DOJ,FBI,Matter Referred to Other Jurisdiction,234
 1994-12,DOJ,FBI,Matter Referred to Other Jurisdiction,160
@@ -23881,7 +23941,7 @@ ym,department,subagency,reason,declined
 2024-11,DOJ,FBI,Matter Referred to Other Jurisdiction,42
 2024-12,DOJ,FBI,Matter Referred to Other Jurisdiction,47
 2025-01,DOJ,FBI,Matter Referred to Other Jurisdiction,83
-2025-02,DOJ,FBI,Matter Referred to Other Jurisdiction,247
+2025-02,DOJ,FBI,Matter Referred to Other Jurisdiction,248
 2025-03,DOJ,FBI,Matter Referred to Other Jurisdiction,156
 2025-04,DOJ,FBI,Matter Referred to Other Jurisdiction,93
 2025-05,DOJ,FBI,Matter Referred to Other Jurisdiction,70
@@ -23896,11 +23956,12 @@ ym,department,subagency,reason,declined
 2026-02,DOJ,FBI,Matter Referred to Other Jurisdiction,72
 2026-03,DOJ,FBI,Matter Referred to Other Jurisdiction,161
 2026-04,DOJ,FBI,Matter Referred to Other Jurisdiction,81
-2026-05,DOJ,FBI,Matter Referred to Other Jurisdiction,63
+2026-05,DOJ,FBI,Matter Referred to Other Jurisdiction,65
 2026-06,DOJ,FBI,Matter Referred to Other Jurisdiction,51
 2026-07,DOJ,FBI,Matter Referred to Other Jurisdiction,79
 2026-08,DOJ,FBI,Matter Referred to Other Jurisdiction,97
-2026-09,DOJ,FBI,Matter Referred to Other Jurisdiction,161
+2026-09,DOJ,FBI,Matter Referred to Other Jurisdiction,165
+2026-10,DOJ,FBI,Matter Referred to Other Jurisdiction,72
 1994-10,DOJ,FBI,Non-Prosecution Agreement,71
 1994-11,DOJ,FBI,Non-Prosecution Agreement,72
 1994-12,DOJ,FBI,Non-Prosecution Agreement,60
@@ -24142,6 +24203,7 @@ ym,department,subagency,reason,declined
 2026-03,DOJ,FBI,Non-Prosecution Agreement,2
 2026-04,DOJ,FBI,Non-Prosecution Agreement,1
 2026-08,DOJ,FBI,Non-Prosecution Agreement,2
+2026-10,DOJ,FBI,Non-Prosecution Agreement,1
 1994-10,DOJ,FBI,Other,216
 1994-11,DOJ,FBI,Other,279
 1994-12,DOJ,FBI,Other,175
@@ -24524,6 +24586,7 @@ ym,department,subagency,reason,declined
 2026-07,DOJ,FBI,Other,15
 2026-08,DOJ,FBI,Other,23
 2026-09,DOJ,FBI,Other,11
+2026-10,DOJ,FBI,Other,4
 1994-10,DOJ,FBI,Prioritization of Federal Resources and Interests,166
 1994-11,DOJ,FBI,Prioritization of Federal Resources and Interests,112
 1994-12,DOJ,FBI,Prioritization of Federal Resources and Interests,156
@@ -24859,8 +24922,8 @@ ym,department,subagency,reason,declined
 2022-06,DOJ,FBI,Prioritization of Federal Resources and Interests,72
 2022-07,DOJ,FBI,Prioritization of Federal Resources and Interests,49
 2022-08,DOJ,FBI,Prioritization of Federal Resources and Interests,92
-2022-09,DOJ,FBI,Prioritization of Federal Resources and Interests,143
-2022-10,DOJ,FBI,Prioritization of Federal Resources and Interests,52
+2022-09,DOJ,FBI,Prioritization of Federal Resources and Interests,142
+2022-10,DOJ,FBI,Prioritization of Federal Resources and Interests,53
 2022-11,DOJ,FBI,Prioritization of Federal Resources and Interests,38
 2022-12,DOJ,FBI,Prioritization of Federal Resources and Interests,56
 2023-01,DOJ,FBI,Prioritization of Federal Resources and Interests,41
@@ -24907,7 +24970,8 @@ ym,department,subagency,reason,declined
 2026-06,DOJ,FBI,Prioritization of Federal Resources and Interests,39
 2026-07,DOJ,FBI,Prioritization of Federal Resources and Interests,51
 2026-08,DOJ,FBI,Prioritization of Federal Resources and Interests,68
-2026-09,DOJ,FBI,Prioritization of Federal Resources and Interests,149
+2026-09,DOJ,FBI,Prioritization of Federal Resources and Interests,154
+2026-10,DOJ,FBI,Prioritization of Federal Resources and Interests,45
 1994-12,DOJ,INS (legacy),Alternative to Federal Prosecution,1
 1995-01,DOJ,INS (legacy),Alternative to Federal Prosecution,2
 1995-03,DOJ,INS (legacy),Alternative to Federal Prosecution,1
@@ -26624,6 +26688,7 @@ ym,department,subagency,reason,declined
 2026-07,DOJ,Other DOJ,Insufficient Evidence,11
 2026-08,DOJ,Other DOJ,Insufficient Evidence,17
 2026-09,DOJ,Other DOJ,Insufficient Evidence,24
+2026-10,DOJ,Other DOJ,Insufficient Evidence,7
 1994-11,DOJ,Other DOJ,Legally Barred,1
 1995-01,DOJ,Other DOJ,Legally Barred,1
 1995-03,DOJ,Other DOJ,Legally Barred,1
@@ -27110,7 +27175,8 @@ ym,department,subagency,reason,declined
 2026-04,DOJ,Other DOJ,Matter Referred to Other Jurisdiction,1
 2026-05,DOJ,Other DOJ,Matter Referred to Other Jurisdiction,2
 2026-07,DOJ,Other DOJ,Matter Referred to Other Jurisdiction,3
-2026-09,DOJ,Other DOJ,Matter Referred to Other Jurisdiction,3
+2026-09,DOJ,Other DOJ,Matter Referred to Other Jurisdiction,4
+2026-10,DOJ,Other DOJ,Matter Referred to Other Jurisdiction,1
 1994-11,DOJ,Other DOJ,Non-Prosecution Agreement,2
 1994-12,DOJ,Other DOJ,Non-Prosecution Agreement,3
 1995-01,DOJ,Other DOJ,Non-Prosecution Agreement,2
@@ -27926,6 +27992,7 @@ ym,department,subagency,reason,declined
 2026-07,DOJ,Other DOJ,Prioritization of Federal Resources and Interests,3
 2026-08,DOJ,Other DOJ,Prioritization of Federal Resources and Interests,4
 2026-09,DOJ,Other DOJ,Prioritization of Federal Resources and Interests,3
+2026-10,DOJ,Other DOJ,Prioritization of Federal Resources and Interests,1
 1994-11,DOJ,USMS,Alternative to Federal Prosecution,1
 1995-01,DOJ,USMS,Alternative to Federal Prosecution,1
 1995-03,DOJ,USMS,Alternative to Federal Prosecution,1
@@ -28146,6 +28213,7 @@ ym,department,subagency,reason,declined
 2026-07,DOJ,USMS,Alternative to Federal Prosecution,6
 2026-08,DOJ,USMS,Alternative to Federal Prosecution,3
 2026-09,DOJ,USMS,Alternative to Federal Prosecution,8
+2026-10,DOJ,USMS,Alternative to Federal Prosecution,2
 1994-10,DOJ,USMS,Defendant Unavailable,3
 1994-11,DOJ,USMS,Defendant Unavailable,8
 1994-12,DOJ,USMS,Defendant Unavailable,10
@@ -28453,6 +28521,7 @@ ym,department,subagency,reason,declined
 2026-06,DOJ,USMS,Defendant Unavailable,1
 2026-07,DOJ,USMS,Defendant Unavailable,1
 2026-09,DOJ,USMS,Defendant Unavailable,2
+2026-10,DOJ,USMS,Defendant Unavailable,1
 1994-10,DOJ,USMS,Insufficient Evidence,5
 1994-11,DOJ,USMS,Insufficient Evidence,4
 1994-12,DOJ,USMS,Insufficient Evidence,8
@@ -28835,8 +28904,9 @@ ym,department,subagency,reason,declined
 2026-05,DOJ,USMS,Insufficient Evidence,8
 2026-06,DOJ,USMS,Insufficient Evidence,8
 2026-07,DOJ,USMS,Insufficient Evidence,14
-2026-08,DOJ,USMS,Insufficient Evidence,12
-2026-09,DOJ,USMS,Insufficient Evidence,25
+2026-08,DOJ,USMS,Insufficient Evidence,13
+2026-09,DOJ,USMS,Insufficient Evidence,28
+2026-10,DOJ,USMS,Insufficient Evidence,14
 1995-06,DOJ,USMS,Legally Barred,1
 1995-08,DOJ,USMS,Legally Barred,1
 1995-12,DOJ,USMS,Legally Barred,1
@@ -29000,6 +29070,7 @@ ym,department,subagency,reason,declined
 2026-06,DOJ,USMS,Legally Barred,2
 2026-07,DOJ,USMS,Legally Barred,2
 2026-09,DOJ,USMS,Legally Barred,4
+2026-10,DOJ,USMS,Legally Barred,1
 1995-01,DOJ,USMS,Matter Referred to Other Jurisdiction,1
 1995-02,DOJ,USMS,Matter Referred to Other Jurisdiction,1
 1995-04,DOJ,USMS,Matter Referred to Other Jurisdiction,1
@@ -29283,6 +29354,7 @@ ym,department,subagency,reason,declined
 2026-07,DOJ,USMS,Matter Referred to Other Jurisdiction,6
 2026-08,DOJ,USMS,Matter Referred to Other Jurisdiction,5
 2026-09,DOJ,USMS,Matter Referred to Other Jurisdiction,3
+2026-10,DOJ,USMS,Matter Referred to Other Jurisdiction,3
 1994-11,DOJ,USMS,Non-Prosecution Agreement,3
 1994-12,DOJ,USMS,Non-Prosecution Agreement,22
 1995-01,DOJ,USMS,Non-Prosecution Agreement,2
@@ -30091,6 +30163,7 @@ ym,department,subagency,reason,declined
 2026-07,DOJ,USMS,Prioritization of Federal Resources and Interests,4
 2026-08,DOJ,USMS,Prioritization of Federal Resources and Interests,5
 2026-09,DOJ,USMS,Prioritization of Federal Resources and Interests,5
+2026-10,DOJ,USMS,Prioritization of Federal Resources and Interests,4
 1994-10,Defense,Air Force OSI,Alternative to Federal Prosecution,1
 1994-11,Defense,Air Force OSI,Alternative to Federal Prosecution,2
 1994-12,Defense,Air Force OSI,Alternative to Federal Prosecution,3
@@ -30795,7 +30868,7 @@ ym,department,subagency,reason,declined
 2026-01,Defense,Air Force OSI,Insufficient Evidence,4
 2026-02,Defense,Air Force OSI,Insufficient Evidence,1
 2026-03,Defense,Air Force OSI,Insufficient Evidence,6
-2026-04,Defense,Air Force OSI,Insufficient Evidence,3
+2026-04,Defense,Air Force OSI,Insufficient Evidence,4
 2026-05,Defense,Air Force OSI,Insufficient Evidence,2
 2026-06,Defense,Air Force OSI,Insufficient Evidence,1
 2026-07,Defense,Air Force OSI,Insufficient Evidence,3
@@ -31001,6 +31074,7 @@ ym,department,subagency,reason,declined
 2026-05,Defense,Air Force OSI,Matter Referred to Other Jurisdiction,1
 2026-06,Defense,Air Force OSI,Matter Referred to Other Jurisdiction,1
 2026-09,Defense,Air Force OSI,Matter Referred to Other Jurisdiction,1
+2026-10,Defense,Air Force OSI,Matter Referred to Other Jurisdiction,1
 1994-12,Defense,Air Force OSI,Non-Prosecution Agreement,2
 1995-02,Defense,Air Force OSI,Non-Prosecution Agreement,5
 1995-03,Defense,Air Force OSI,Non-Prosecution Agreement,1
@@ -32281,8 +32355,9 @@ ym,department,subagency,reason,declined
 2026-05,Defense,Army CID,Insufficient Evidence,3
 2026-06,Defense,Army CID,Insufficient Evidence,3
 2026-07,Defense,Army CID,Insufficient Evidence,5
-2026-08,Defense,Army CID,Insufficient Evidence,7
-2026-09,Defense,Army CID,Insufficient Evidence,15
+2026-08,Defense,Army CID,Insufficient Evidence,8
+2026-09,Defense,Army CID,Insufficient Evidence,17
+2026-10,Defense,Army CID,Insufficient Evidence,4
 1994-10,Defense,Army CID,Legally Barred,1
 1994-12,Defense,Army CID,Legally Barred,1
 1995-01,Defense,Army CID,Legally Barred,1
@@ -32444,6 +32519,7 @@ ym,department,subagency,reason,declined
 2026-03,Defense,Army CID,Legally Barred,1
 2026-08,Defense,Army CID,Legally Barred,2
 2026-09,Defense,Army CID,Legally Barred,1
+2026-10,Defense,Army CID,Legally Barred,1
 1994-10,Defense,Army CID,Matter Referred to Other Jurisdiction,1
 1994-11,Defense,Army CID,Matter Referred to Other Jurisdiction,1
 1995-01,Defense,Army CID,Matter Referred to Other Jurisdiction,1
@@ -33956,6 +34032,7 @@ ym,department,subagency,reason,declined
 2026-07,Defense,DCIS/DoD,Insufficient Evidence,3
 2026-08,Defense,DCIS/DoD,Insufficient Evidence,10
 2026-09,Defense,DCIS/DoD,Insufficient Evidence,12
+2026-10,Defense,DCIS/DoD,Insufficient Evidence,3
 1994-10,Defense,DCIS/DoD,Legally Barred,1
 1995-03,Defense,DCIS/DoD,Legally Barred,1
 1995-06,Defense,DCIS/DoD,Legally Barred,1
@@ -35676,7 +35753,8 @@ ym,department,subagency,reason,declined
 2026-06,Defense,Navy NCIS,Insufficient Evidence,5
 2026-07,Defense,Navy NCIS,Insufficient Evidence,2
 2026-08,Defense,Navy NCIS,Insufficient Evidence,1
-2026-09,Defense,Navy NCIS,Insufficient Evidence,7
+2026-09,Defense,Navy NCIS,Insufficient Evidence,8
+2026-10,Defense,Navy NCIS,Insufficient Evidence,3
 1994-11,Defense,Navy NCIS,Legally Barred,1
 1995-02,Defense,Navy NCIS,Legally Barred,2
 1995-03,Defense,Navy NCIS,Legally Barred,1
@@ -35768,6 +35846,7 @@ ym,department,subagency,reason,declined
 2025-02,Defense,Navy NCIS,Legally Barred,2
 2025-06,Defense,Navy NCIS,Legally Barred,1
 2026-02,Defense,Navy NCIS,Legally Barred,1
+2026-10,Defense,Navy NCIS,Legally Barred,1
 1994-12,Defense,Navy NCIS,Matter Referred to Other Jurisdiction,1
 1995-01,Defense,Navy NCIS,Matter Referred to Other Jurisdiction,1
 1995-02,Defense,Navy NCIS,Matter Referred to Other Jurisdiction,1
@@ -36917,7 +36996,7 @@ ym,department,subagency,reason,declined
 2023-12,Education,Other Education,Insufficient Evidence,1
 2024-02,Education,Other Education,Insufficient Evidence,1
 2024-03,Education,Other Education,Insufficient Evidence,3
-2024-04,Education,Other Education,Insufficient Evidence,3
+2024-04,Education,Other Education,Insufficient Evidence,2
 2024-06,Education,Other Education,Insufficient Evidence,2
 2024-07,Education,Other Education,Insufficient Evidence,2
 2024-08,Education,Other Education,Insufficient Evidence,3
@@ -37736,6 +37815,7 @@ ym,department,subagency,reason,declined
 2026-01,HHS,FDA,Alternative to Federal Prosecution,1
 2026-03,HHS,FDA,Alternative to Federal Prosecution,1
 2026-08,HHS,FDA,Alternative to Federal Prosecution,1
+2026-09,HHS,FDA,Alternative to Federal Prosecution,1
 1994-10,HHS,FDA,Defendant Unavailable,1
 1994-12,HHS,FDA,Defendant Unavailable,1
 1995-02,HHS,FDA,Defendant Unavailable,1
@@ -38232,7 +38312,8 @@ ym,department,subagency,reason,declined
 2026-06,HHS,FDA,Insufficient Evidence,1
 2026-07,HHS,FDA,Insufficient Evidence,2
 2026-08,HHS,FDA,Insufficient Evidence,2
-2026-09,HHS,FDA,Insufficient Evidence,15
+2026-09,HHS,FDA,Insufficient Evidence,14
+2026-10,HHS,FDA,Insufficient Evidence,1
 1995-07,HHS,FDA,Legally Barred,1
 1996-09,HHS,FDA,Legally Barred,1
 1999-07,HHS,FDA,Legally Barred,12
@@ -38797,6 +38878,7 @@ ym,department,subagency,reason,declined
 2026-03,HHS,FDA,Prioritization of Federal Resources and Interests,3
 2026-07,HHS,FDA,Prioritization of Federal Resources and Interests,1
 2026-09,HHS,FDA,Prioritization of Federal Resources and Interests,2
+2026-10,HHS,FDA,Prioritization of Federal Resources and Interests,1
 1995-03,HHS,HHS-OIG,Alternative to Federal Prosecution,1
 1995-07,HHS,HHS-OIG,Alternative to Federal Prosecution,1
 1995-10,HHS,HHS-OIG,Alternative to Federal Prosecution,1
@@ -39473,6 +39555,7 @@ ym,department,subagency,reason,declined
 2026-07,HHS,HHS-OIG,Insufficient Evidence,7
 2026-08,HHS,HHS-OIG,Insufficient Evidence,4
 2026-09,HHS,HHS-OIG,Insufficient Evidence,19
+2026-10,HHS,HHS-OIG,Insufficient Evidence,4
 1997-03,HHS,HHS-OIG,Legally Barred,1
 1999-09,HHS,HHS-OIG,Legally Barred,1
 2001-03,HHS,HHS-OIG,Legally Barred,2
@@ -39677,6 +39760,7 @@ ym,department,subagency,reason,declined
 2026-06,HHS,HHS-OIG,Matter Referred to Other Jurisdiction,1
 2026-08,HHS,HHS-OIG,Matter Referred to Other Jurisdiction,1
 2026-09,HHS,HHS-OIG,Matter Referred to Other Jurisdiction,2
+2026-10,HHS,HHS-OIG,Matter Referred to Other Jurisdiction,2
 1995-04,HHS,HHS-OIG,Non-Prosecution Agreement,1
 1995-05,HHS,HHS-OIG,Non-Prosecution Agreement,1
 1996-02,HHS,HHS-OIG,Non-Prosecution Agreement,1
@@ -40192,6 +40276,7 @@ ym,department,subagency,reason,declined
 2026-06,HHS,HHS-OIG,Prioritization of Federal Resources and Interests,3
 2026-07,HHS,HHS-OIG,Prioritization of Federal Resources and Interests,3
 2026-08,HHS,HHS-OIG,Prioritization of Federal Resources and Interests,1
+2026-10,HHS,HHS-OIG,Prioritization of Federal Resources and Interests,3
 1994-10,HHS,Other HHS,Alternative to Federal Prosecution,1
 1994-11,HHS,Other HHS,Alternative to Federal Prosecution,6
 1994-12,HHS,Other HHS,Alternative to Federal Prosecution,3
@@ -40943,6 +41028,7 @@ ym,department,subagency,reason,declined
 2026-07,HHS,Other HHS,Insufficient Evidence,6
 2026-08,HHS,Other HHS,Insufficient Evidence,4
 2026-09,HHS,Other HHS,Insufficient Evidence,5
+2026-10,HHS,Other HHS,Insufficient Evidence,1
 1994-10,HHS,Other HHS,Legally Barred,2
 1995-01,HHS,Other HHS,Legally Barred,1
 1995-09,HHS,Other HHS,Legally Barred,1
@@ -41843,7 +41929,9 @@ ym,department,subagency,reason,declined
 2026-01,HHS,Other HHS,Prioritization of Federal Resources and Interests,1
 2026-03,HHS,Other HHS,Prioritization of Federal Resources and Interests,1
 2026-05,HHS,Other HHS,Prioritization of Federal Resources and Interests,1
+2026-07,HHS,Other HHS,Prioritization of Federal Resources and Interests,1
 2026-09,HHS,Other HHS,Prioritization of Federal Resources and Interests,5
+2026-10,HHS,Other HHS,Prioritization of Federal Resources and Interests,1
 1994-11,HUD,Other HUD,Alternative to Federal Prosecution,1
 1995-01,HUD,Other HUD,Alternative to Federal Prosecution,2
 1995-02,HUD,Other HUD,Alternative to Federal Prosecution,1
@@ -42426,6 +42514,7 @@ ym,department,subagency,reason,declined
 2026-06,HUD,Other HUD,Insufficient Evidence,2
 2026-07,HUD,Other HUD,Insufficient Evidence,4
 2026-09,HUD,Other HUD,Insufficient Evidence,6
+2026-10,HUD,Other HUD,Insufficient Evidence,1
 1994-10,HUD,Other HUD,Legally Barred,1
 1995-07,HUD,Other HUD,Legally Barred,1
 1995-11,HUD,Other HUD,Legally Barred,1
@@ -43070,6 +43159,7 @@ ym,department,subagency,reason,declined
 2026-02,HUD,Other HUD,Prioritization of Federal Resources and Interests,1
 2026-08,HUD,Other HUD,Prioritization of Federal Resources and Interests,1
 2026-09,HUD,Other HUD,Prioritization of Federal Resources and Interests,1
+2026-10,HUD,Other HUD,Prioritization of Federal Resources and Interests,1
 1995-02,Interior,BIA,Alternative to Federal Prosecution,1
 1995-04,Interior,BIA,Alternative to Federal Prosecution,1
 1995-09,Interior,BIA,Alternative to Federal Prosecution,1
@@ -43795,6 +43885,7 @@ ym,department,subagency,reason,declined
 2026-07,Interior,BIA,Insufficient Evidence,6
 2026-08,Interior,BIA,Insufficient Evidence,4
 2026-09,Interior,BIA,Insufficient Evidence,11
+2026-10,Interior,BIA,Insufficient Evidence,9
 1994-10,Interior,BIA,Legally Barred,2
 1994-12,Interior,BIA,Legally Barred,1
 1995-01,Interior,BIA,Legally Barred,3
@@ -44734,6 +44825,7 @@ ym,department,subagency,reason,declined
 2025-07,Interior,BIA,Prioritization of Federal Resources and Interests,1
 2025-09,Interior,BIA,Prioritization of Federal Resources and Interests,1
 2026-03,Interior,BIA,Prioritization of Federal Resources and Interests,3
+2026-10,Interior,BIA,Prioritization of Federal Resources and Interests,1
 1994-10,Interior,BLM,Alternative to Federal Prosecution,1
 1995-03,Interior,BLM,Alternative to Federal Prosecution,1
 1995-11,Interior,BLM,Alternative to Federal Prosecution,1
@@ -45521,7 +45613,8 @@ ym,department,subagency,reason,declined
 2025-09,Interior,Fish & Wildlife,Alternative to Federal Prosecution,2
 2025-11,Interior,Fish & Wildlife,Alternative to Federal Prosecution,1
 2026-03,Interior,Fish & Wildlife,Alternative to Federal Prosecution,1
-2026-09,Interior,Fish & Wildlife,Alternative to Federal Prosecution,1
+2026-09,Interior,Fish & Wildlife,Alternative to Federal Prosecution,2
+2026-10,Interior,Fish & Wildlife,Alternative to Federal Prosecution,1
 1994-10,Interior,Fish & Wildlife,Defendant Unavailable,2
 1994-11,Interior,Fish & Wildlife,Defendant Unavailable,3
 1994-12,Interior,Fish & Wildlife,Defendant Unavailable,4
@@ -46043,7 +46136,8 @@ ym,department,subagency,reason,declined
 2026-04,Interior,Fish & Wildlife,Insufficient Evidence,2
 2026-07,Interior,Fish & Wildlife,Insufficient Evidence,2
 2026-08,Interior,Fish & Wildlife,Insufficient Evidence,4
-2026-09,Interior,Fish & Wildlife,Insufficient Evidence,15
+2026-09,Interior,Fish & Wildlife,Insufficient Evidence,16
+2026-10,Interior,Fish & Wildlife,Insufficient Evidence,7
 1994-10,Interior,Fish & Wildlife,Legally Barred,5
 1995-02,Interior,Fish & Wildlife,Legally Barred,2
 1995-03,Interior,Fish & Wildlife,Legally Barred,1
@@ -46110,6 +46204,7 @@ ym,department,subagency,reason,declined
 2025-09,Interior,Fish & Wildlife,Legally Barred,2
 2026-03,Interior,Fish & Wildlife,Legally Barred,1
 2026-04,Interior,Fish & Wildlife,Legally Barred,1
+2026-10,Interior,Fish & Wildlife,Legally Barred,1
 1995-06,Interior,Fish & Wildlife,Matter Referred to Other Jurisdiction,2
 1995-09,Interior,Fish & Wildlife,Matter Referred to Other Jurisdiction,1
 1996-08,Interior,Fish & Wildlife,Matter Referred to Other Jurisdiction,1
@@ -47498,7 +47593,8 @@ ym,department,subagency,reason,declined
 2026-06,Interior,NPS,Insufficient Evidence,2
 2026-07,Interior,NPS,Insufficient Evidence,1
 2026-08,Interior,NPS,Insufficient Evidence,3
-2026-09,Interior,NPS,Insufficient Evidence,7
+2026-09,Interior,NPS,Insufficient Evidence,8
+2026-10,Interior,NPS,Insufficient Evidence,2
 1994-11,Interior,NPS,Legally Barred,81
 1995-03,Interior,NPS,Legally Barred,1
 1995-05,Interior,NPS,Legally Barred,1
@@ -48212,6 +48308,7 @@ ym,department,subagency,reason,declined
 2023-07,Interior,Other Interior,Alternative to Federal Prosecution,1
 2025-07,Interior,Other Interior,Alternative to Federal Prosecution,1
 2025-11,Interior,Other Interior,Alternative to Federal Prosecution,1
+2026-10,Interior,Other Interior,Alternative to Federal Prosecution,1
 1994-10,Interior,Other Interior,Defendant Unavailable,1
 1995-01,Interior,Other Interior,Defendant Unavailable,2
 1995-05,Interior,Other Interior,Defendant Unavailable,1
@@ -48520,6 +48617,7 @@ ym,department,subagency,reason,declined
 2026-03,Interior,Other Interior,Insufficient Evidence,1
 2026-04,Interior,Other Interior,Insufficient Evidence,1
 2026-05,Interior,Other Interior,Insufficient Evidence,1
+2026-10,Interior,Other Interior,Insufficient Evidence,2
 1994-11,Interior,Other Interior,Legally Barred,4
 1995-04,Interior,Other Interior,Legally Barred,1
 1996-08,Interior,Other Interior,Legally Barred,2
@@ -49544,7 +49642,8 @@ ym,department,subagency,reason,declined
 2026-05,Labor,Other Labor,Insufficient Evidence,1
 2026-07,Labor,Other Labor,Insufficient Evidence,7
 2026-08,Labor,Other Labor,Insufficient Evidence,10
-2026-09,Labor,Other Labor,Insufficient Evidence,12
+2026-09,Labor,Other Labor,Insufficient Evidence,13
+2026-10,Labor,Other Labor,Insufficient Evidence,3
 1995-02,Labor,Other Labor,Legally Barred,1
 1995-04,Labor,Other Labor,Legally Barred,1
 1995-10,Labor,Other Labor,Legally Barred,1
@@ -49847,6 +49946,7 @@ ym,department,subagency,reason,declined
 2026-05,Labor,Other Labor,Matter Referred to Other Jurisdiction,1
 2026-07,Labor,Other Labor,Matter Referred to Other Jurisdiction,1
 2026-09,Labor,Other Labor,Matter Referred to Other Jurisdiction,1
+2026-10,Labor,Other Labor,Matter Referred to Other Jurisdiction,1
 1994-10,Labor,Other Labor,Non-Prosecution Agreement,4
 1994-11,Labor,Other Labor,Non-Prosecution Agreement,4
 1994-12,Labor,Other Labor,Non-Prosecution Agreement,2
@@ -50805,7 +50905,7 @@ ym,department,subagency,reason,declined
 2026-03,State,Diplomatic Security,Defendant Unavailable,1
 2026-04,State,Diplomatic Security,Defendant Unavailable,1
 2026-06,State,Diplomatic Security,Defendant Unavailable,1
-2026-09,State,Diplomatic Security,Defendant Unavailable,1
+2026-09,State,Diplomatic Security,Defendant Unavailable,2
 1994-10,State,Diplomatic Security,Insufficient Evidence,1
 1994-11,State,Diplomatic Security,Insufficient Evidence,2
 1994-12,State,Diplomatic Security,Insufficient Evidence,2
@@ -51175,7 +51275,7 @@ ym,department,subagency,reason,declined
 2025-11,State,Diplomatic Security,Insufficient Evidence,3
 2025-12,State,Diplomatic Security,Insufficient Evidence,2
 2026-01,State,Diplomatic Security,Insufficient Evidence,3
-2026-02,State,Diplomatic Security,Insufficient Evidence,5
+2026-02,State,Diplomatic Security,Insufficient Evidence,6
 2026-03,State,Diplomatic Security,Insufficient Evidence,10
 2026-04,State,Diplomatic Security,Insufficient Evidence,4
 2026-05,State,Diplomatic Security,Insufficient Evidence,3
@@ -51183,6 +51283,7 @@ ym,department,subagency,reason,declined
 2026-07,State,Diplomatic Security,Insufficient Evidence,3
 2026-08,State,Diplomatic Security,Insufficient Evidence,5
 2026-09,State,Diplomatic Security,Insufficient Evidence,12
+2026-10,State,Diplomatic Security,Insufficient Evidence,5
 1995-02,State,Diplomatic Security,Legally Barred,1
 1995-06,State,Diplomatic Security,Legally Barred,1
 1996-03,State,Diplomatic Security,Legally Barred,1
@@ -51453,6 +51554,7 @@ ym,department,subagency,reason,declined
 2026-03,State,Diplomatic Security,Matter Referred to Other Jurisdiction,3
 2026-04,State,Diplomatic Security,Matter Referred to Other Jurisdiction,1
 2026-06,State,Diplomatic Security,Matter Referred to Other Jurisdiction,1
+2026-10,State,Diplomatic Security,Matter Referred to Other Jurisdiction,1
 1994-10,State,Diplomatic Security,Non-Prosecution Agreement,1
 1994-12,State,Diplomatic Security,Non-Prosecution Agreement,1
 1995-01,State,Diplomatic Security,Non-Prosecution Agreement,2
@@ -52109,6 +52211,7 @@ ym,department,subagency,reason,declined
 2026-04,State,Diplomatic Security,Prioritization of Federal Resources and Interests,1
 2026-05,State,Diplomatic Security,Prioritization of Federal Resources and Interests,2
 2026-09,State,Diplomatic Security,Prioritization of Federal Resources and Interests,2
+2026-10,State,Diplomatic Security,Prioritization of Federal Resources and Interests,1
 2012-03,State,Other State,Legally Barred,1
 2002-10,State,Other State,Matter Referred to Other Jurisdiction,1
 2005-09,State,Other State,Matter Referred to Other Jurisdiction,1
@@ -52497,7 +52600,8 @@ ym,department,subagency,reason,declined
 2026-06,State/Local & Other,State/Local & Other,Alternative to Federal Prosecution,12
 2026-07,State/Local & Other,State/Local & Other,Alternative to Federal Prosecution,17
 2026-08,State/Local & Other,State/Local & Other,Alternative to Federal Prosecution,22
-2026-09,State/Local & Other,State/Local & Other,Alternative to Federal Prosecution,21
+2026-09,State/Local & Other,State/Local & Other,Alternative to Federal Prosecution,24
+2026-10,State/Local & Other,State/Local & Other,Alternative to Federal Prosecution,26
 1994-10,State/Local & Other,State/Local & Other,Defendant Unavailable,26
 1994-11,State/Local & Other,State/Local & Other,Defendant Unavailable,36
 1994-12,State/Local & Other,State/Local & Other,Defendant Unavailable,26
@@ -52693,7 +52797,7 @@ ym,department,subagency,reason,declined
 2010-10,State/Local & Other,State/Local & Other,Defendant Unavailable,38
 2010-11,State/Local & Other,State/Local & Other,Defendant Unavailable,33
 2010-12,State/Local & Other,State/Local & Other,Defendant Unavailable,31
-2011-01,State/Local & Other,State/Local & Other,Defendant Unavailable,45
+2011-01,State/Local & Other,State/Local & Other,Defendant Unavailable,44
 2011-02,State/Local & Other,State/Local & Other,Defendant Unavailable,31
 2011-03,State/Local & Other,State/Local & Other,Defendant Unavailable,57
 2011-04,State/Local & Other,State/Local & Other,Defendant Unavailable,38
@@ -53246,7 +53350,7 @@ ym,department,subagency,reason,declined
 2025-07,State/Local & Other,State/Local & Other,Insufficient Evidence,75
 2025-08,State/Local & Other,State/Local & Other,Insufficient Evidence,108
 2025-09,State/Local & Other,State/Local & Other,Insufficient Evidence,147
-2025-10,State/Local & Other,State/Local & Other,Insufficient Evidence,61
+2025-10,State/Local & Other,State/Local & Other,Insufficient Evidence,60
 2025-11,State/Local & Other,State/Local & Other,Insufficient Evidence,51
 2025-12,State/Local & Other,State/Local & Other,Insufficient Evidence,38
 2026-01,State/Local & Other,State/Local & Other,Insufficient Evidence,53
@@ -53256,8 +53360,9 @@ ym,department,subagency,reason,declined
 2026-05,State/Local & Other,State/Local & Other,Insufficient Evidence,68
 2026-06,State/Local & Other,State/Local & Other,Insufficient Evidence,64
 2026-07,State/Local & Other,State/Local & Other,Insufficient Evidence,97
-2026-08,State/Local & Other,State/Local & Other,Insufficient Evidence,110
-2026-09,State/Local & Other,State/Local & Other,Insufficient Evidence,213
+2026-08,State/Local & Other,State/Local & Other,Insufficient Evidence,109
+2026-09,State/Local & Other,State/Local & Other,Insufficient Evidence,215
+2026-10,State/Local & Other,State/Local & Other,Insufficient Evidence,80
 1994-11,State/Local & Other,State/Local & Other,Legally Barred,60
 1994-12,State/Local & Other,State/Local & Other,Legally Barred,2
 1995-01,State/Local & Other,State/Local & Other,Legally Barred,4
@@ -53632,6 +53737,7 @@ ym,department,subagency,reason,declined
 2026-07,State/Local & Other,State/Local & Other,Legally Barred,3
 2026-08,State/Local & Other,State/Local & Other,Legally Barred,2
 2026-09,State/Local & Other,State/Local & Other,Legally Barred,4
+2026-10,State/Local & Other,State/Local & Other,Legally Barred,5
 1994-10,State/Local & Other,State/Local & Other,Matter Referred to Other Jurisdiction,6
 1994-11,State/Local & Other,State/Local & Other,Matter Referred to Other Jurisdiction,8
 1994-12,State/Local & Other,State/Local & Other,Matter Referred to Other Jurisdiction,2
@@ -54013,8 +54119,9 @@ ym,department,subagency,reason,declined
 2026-05,State/Local & Other,State/Local & Other,Matter Referred to Other Jurisdiction,27
 2026-06,State/Local & Other,State/Local & Other,Matter Referred to Other Jurisdiction,23
 2026-07,State/Local & Other,State/Local & Other,Matter Referred to Other Jurisdiction,32
-2026-08,State/Local & Other,State/Local & Other,Matter Referred to Other Jurisdiction,32
+2026-08,State/Local & Other,State/Local & Other,Matter Referred to Other Jurisdiction,33
 2026-09,State/Local & Other,State/Local & Other,Matter Referred to Other Jurisdiction,49
+2026-10,State/Local & Other,State/Local & Other,Matter Referred to Other Jurisdiction,20
 1994-10,State/Local & Other,State/Local & Other,Non-Prosecution Agreement,7
 1994-11,State/Local & Other,State/Local & Other,Non-Prosecution Agreement,13
 1994-12,State/Local & Other,State/Local & Other,Non-Prosecution Agreement,5
@@ -54966,7 +55073,8 @@ ym,department,subagency,reason,declined
 2026-06,State/Local & Other,State/Local & Other,Prioritization of Federal Resources and Interests,11
 2026-07,State/Local & Other,State/Local & Other,Prioritization of Federal Resources and Interests,13
 2026-08,State/Local & Other,State/Local & Other,Prioritization of Federal Resources and Interests,25
-2026-09,State/Local & Other,State/Local & Other,Prioritization of Federal Resources and Interests,38
+2026-09,State/Local & Other,State/Local & Other,Prioritization of Federal Resources and Interests,39
+2026-10,State/Local & Other,State/Local & Other,Prioritization of Federal Resources and Interests,18
 1994-10,Treasury,IRS-CI,Alternative to Federal Prosecution,1
 1994-11,Treasury,IRS-CI,Alternative to Federal Prosecution,1
 1995-01,Treasury,IRS-CI,Alternative to Federal Prosecution,2
@@ -55211,6 +55319,7 @@ ym,department,subagency,reason,declined
 2026-05,Treasury,IRS-CI,Alternative to Federal Prosecution,1
 2026-06,Treasury,IRS-CI,Alternative to Federal Prosecution,2
 2026-09,Treasury,IRS-CI,Alternative to Federal Prosecution,6
+2026-10,Treasury,IRS-CI,Alternative to Federal Prosecution,2
 1994-10,Treasury,IRS-CI,Defendant Unavailable,5
 1994-11,Treasury,IRS-CI,Defendant Unavailable,10
 1994-12,Treasury,IRS-CI,Defendant Unavailable,6
@@ -55532,6 +55641,7 @@ ym,department,subagency,reason,declined
 2026-07,Treasury,IRS-CI,Defendant Unavailable,1
 2026-08,Treasury,IRS-CI,Defendant Unavailable,2
 2026-09,Treasury,IRS-CI,Defendant Unavailable,2
+2026-10,Treasury,IRS-CI,Defendant Unavailable,1
 1994-10,Treasury,IRS-CI,Insufficient Evidence,43
 1994-11,Treasury,IRS-CI,Insufficient Evidence,48
 1994-12,Treasury,IRS-CI,Insufficient Evidence,26
@@ -55915,7 +56025,8 @@ ym,department,subagency,reason,declined
 2026-06,Treasury,IRS-CI,Insufficient Evidence,14
 2026-07,Treasury,IRS-CI,Insufficient Evidence,54
 2026-08,Treasury,IRS-CI,Insufficient Evidence,32
-2026-09,Treasury,IRS-CI,Insufficient Evidence,61
+2026-09,Treasury,IRS-CI,Insufficient Evidence,63
+2026-10,Treasury,IRS-CI,Insufficient Evidence,13
 1994-10,Treasury,IRS-CI,Legally Barred,1
 1994-12,Treasury,IRS-CI,Legally Barred,1
 1995-02,Treasury,IRS-CI,Legally Barred,2
@@ -56150,6 +56261,7 @@ ym,department,subagency,reason,declined
 2026-04,Treasury,IRS-CI,Legally Barred,1
 2026-08,Treasury,IRS-CI,Legally Barred,2
 2026-09,Treasury,IRS-CI,Legally Barred,2
+2026-10,Treasury,IRS-CI,Legally Barred,2
 1994-10,Treasury,IRS-CI,Matter Referred to Other Jurisdiction,61
 1994-12,Treasury,IRS-CI,Matter Referred to Other Jurisdiction,1
 1995-01,Treasury,IRS-CI,Matter Referred to Other Jurisdiction,8
@@ -56484,7 +56596,7 @@ ym,department,subagency,reason,declined
 2026-04,Treasury,IRS-CI,Matter Referred to Other Jurisdiction,3
 2026-05,Treasury,IRS-CI,Matter Referred to Other Jurisdiction,1
 2026-06,Treasury,IRS-CI,Matter Referred to Other Jurisdiction,3
-2026-07,Treasury,IRS-CI,Matter Referred to Other Jurisdiction,4
+2026-07,Treasury,IRS-CI,Matter Referred to Other Jurisdiction,5
 2026-08,Treasury,IRS-CI,Matter Referred to Other Jurisdiction,2
 2026-09,Treasury,IRS-CI,Matter Referred to Other Jurisdiction,2
 1994-10,Treasury,IRS-CI,Non-Prosecution Agreement,6
@@ -56715,6 +56827,7 @@ ym,department,subagency,reason,declined
 2013-07,Treasury,IRS-CI,Non-Prosecution Agreement,20
 2013-08,Treasury,IRS-CI,Non-Prosecution Agreement,14
 2013-09,Treasury,IRS-CI,Non-Prosecution Agreement,20
+2026-10,Treasury,IRS-CI,Non-Prosecution Agreement,2
 1994-10,Treasury,IRS-CI,Other,20
 1994-11,Treasury,IRS-CI,Other,9
 1994-12,Treasury,IRS-CI,Other,2
@@ -57011,6 +57124,7 @@ ym,department,subagency,reason,declined
 2025-05,Treasury,IRS-CI,Other,1
 2025-09,Treasury,IRS-CI,Other,1
 2025-11,Treasury,IRS-CI,Other,1
+2026-10,Treasury,IRS-CI,Other,1
 1994-10,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,1
 1994-11,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,3
 1994-12,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,3
@@ -57369,7 +57483,7 @@ ym,department,subagency,reason,declined
 2024-11,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,1
 2024-12,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,1
 2025-01,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,3
-2025-02,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,36
+2025-02,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,35
 2025-03,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,11
 2025-04,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,5
 2025-05,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,2
@@ -57387,7 +57501,8 @@ ym,department,subagency,reason,declined
 2026-06,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,3
 2026-07,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,7
 2026-08,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,2
-2026-09,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,13
+2026-09,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,16
+2026-10,Treasury,IRS-CI,Prioritization of Federal Resources and Interests,5
 1995-05,Treasury,Other Treasury,Alternative to Federal Prosecution,1
 1995-09,Treasury,Other Treasury,Alternative to Federal Prosecution,1
 1995-11,Treasury,Other Treasury,Alternative to Federal Prosecution,2
@@ -57960,6 +58075,7 @@ ym,department,subagency,reason,declined
 2026-07,Treasury,Other Treasury,Insufficient Evidence,2
 2026-08,Treasury,Other Treasury,Insufficient Evidence,5
 2026-09,Treasury,Other Treasury,Insufficient Evidence,2
+2026-10,Treasury,Other Treasury,Insufficient Evidence,1
 1995-01,Treasury,Other Treasury,Legally Barred,1
 1999-11,Treasury,Other Treasury,Legally Barred,1
 2000-07,Treasury,Other Treasury,Legally Barred,1
@@ -58631,6 +58747,7 @@ ym,department,subagency,reason,declined
 2026-04,Treasury,Other Treasury,Prioritization of Federal Resources and Interests,1
 2026-07,Treasury,Other Treasury,Prioritization of Federal Resources and Interests,1
 2026-08,Treasury,Other Treasury,Prioritization of Federal Resources and Interests,1
+2026-10,Treasury,Other Treasury,Prioritization of Federal Resources and Interests,1
 1994-10,USPS,Postal Inspection,Alternative to Federal Prosecution,6
 1994-11,USPS,Postal Inspection,Alternative to Federal Prosecution,11
 1994-12,USPS,Postal Inspection,Alternative to Federal Prosecution,6
@@ -59004,7 +59121,9 @@ ym,department,subagency,reason,declined
 2026-05,USPS,Postal Inspection,Alternative to Federal Prosecution,4
 2026-06,USPS,Postal Inspection,Alternative to Federal Prosecution,7
 2026-07,USPS,Postal Inspection,Alternative to Federal Prosecution,3
-2026-09,USPS,Postal Inspection,Alternative to Federal Prosecution,9
+2026-08,USPS,Postal Inspection,Alternative to Federal Prosecution,1
+2026-09,USPS,Postal Inspection,Alternative to Federal Prosecution,11
+2026-10,USPS,Postal Inspection,Alternative to Federal Prosecution,7
 1994-10,USPS,Postal Inspection,Defendant Unavailable,25
 1994-11,USPS,Postal Inspection,Defendant Unavailable,25
 1994-12,USPS,Postal Inspection,Defendant Unavailable,20
@@ -59692,7 +59811,8 @@ ym,department,subagency,reason,declined
 2026-06,USPS,Postal Inspection,Insufficient Evidence,40
 2026-07,USPS,Postal Inspection,Insufficient Evidence,42
 2026-08,USPS,Postal Inspection,Insufficient Evidence,56
-2026-09,USPS,Postal Inspection,Insufficient Evidence,96
+2026-09,USPS,Postal Inspection,Insufficient Evidence,100
+2026-10,USPS,Postal Inspection,Insufficient Evidence,34
 1994-12,USPS,Postal Inspection,Legally Barred,2
 1995-01,USPS,Postal Inspection,Legally Barred,4
 1995-02,USPS,Postal Inspection,Legally Barred,2
@@ -60344,7 +60464,7 @@ ym,department,subagency,reason,declined
 2025-03,USPS,Postal Inspection,Matter Referred to Other Jurisdiction,6
 2025-04,USPS,Postal Inspection,Matter Referred to Other Jurisdiction,6
 2025-05,USPS,Postal Inspection,Matter Referred to Other Jurisdiction,3
-2025-06,USPS,Postal Inspection,Matter Referred to Other Jurisdiction,4
+2025-06,USPS,Postal Inspection,Matter Referred to Other Jurisdiction,5
 2025-07,USPS,Postal Inspection,Matter Referred to Other Jurisdiction,3
 2025-08,USPS,Postal Inspection,Matter Referred to Other Jurisdiction,5
 2025-09,USPS,Postal Inspection,Matter Referred to Other Jurisdiction,14
@@ -60360,6 +60480,7 @@ ym,department,subagency,reason,declined
 2026-07,USPS,Postal Inspection,Matter Referred to Other Jurisdiction,8
 2026-08,USPS,Postal Inspection,Matter Referred to Other Jurisdiction,6
 2026-09,USPS,Postal Inspection,Matter Referred to Other Jurisdiction,19
+2026-10,USPS,Postal Inspection,Matter Referred to Other Jurisdiction,4
 1994-10,USPS,Postal Inspection,Non-Prosecution Agreement,6
 1994-11,USPS,Postal Inspection,Non-Prosecution Agreement,7
 1994-12,USPS,Postal Inspection,Non-Prosecution Agreement,9
@@ -61104,7 +61225,7 @@ ym,department,subagency,reason,declined
 2012-07,USPS,Postal Inspection,Prioritization of Federal Resources and Interests,14
 2012-08,USPS,Postal Inspection,Prioritization of Federal Resources and Interests,7
 2012-09,USPS,Postal Inspection,Prioritization of Federal Resources and Interests,13
-2012-10,USPS,Postal Inspection,Prioritization of Federal Resources and Interests,13
+2012-10,USPS,Postal Inspection,Prioritization of Federal Resources and Interests,12
 2012-11,USPS,Postal Inspection,Prioritization of Federal Resources and Interests,10
 2012-12,USPS,Postal Inspection,Prioritization of Federal Resources and Interests,6
 2013-01,USPS,Postal Inspection,Prioritization of Federal Resources and Interests,4
@@ -61270,7 +61391,8 @@ ym,department,subagency,reason,declined
 2026-06,USPS,Postal Inspection,Prioritization of Federal Resources and Interests,8
 2026-07,USPS,Postal Inspection,Prioritization of Federal Resources and Interests,10
 2026-08,USPS,Postal Inspection,Prioritization of Federal Resources and Interests,29
-2026-09,USPS,Postal Inspection,Prioritization of Federal Resources and Interests,11
+2026-09,USPS,Postal Inspection,Prioritization of Federal Resources and Interests,12
+2026-10,USPS,Postal Inspection,Prioritization of Federal Resources and Interests,7
 2008-09,USPS,USPS-OIG,Alternative to Federal Prosecution,1
 2008-11,USPS,USPS-OIG,Alternative to Federal Prosecution,1
 2008-12,USPS,USPS-OIG,Alternative to Federal Prosecution,2
@@ -61385,6 +61507,7 @@ ym,department,subagency,reason,declined
 2026-03,USPS,USPS-OIG,Alternative to Federal Prosecution,6
 2026-06,USPS,USPS-OIG,Alternative to Federal Prosecution,2
 2026-09,USPS,USPS-OIG,Alternative to Federal Prosecution,1
+2026-10,USPS,USPS-OIG,Alternative to Federal Prosecution,1
 2007-02,USPS,USPS-OIG,Defendant Unavailable,1
 2007-08,USPS,USPS-OIG,Defendant Unavailable,1
 2007-09,USPS,USPS-OIG,Defendant Unavailable,2
@@ -61660,9 +61783,10 @@ ym,department,subagency,reason,declined
 2026-04,USPS,USPS-OIG,Insufficient Evidence,5
 2026-05,USPS,USPS-OIG,Insufficient Evidence,4
 2026-06,USPS,USPS-OIG,Insufficient Evidence,4
-2026-07,USPS,USPS-OIG,Insufficient Evidence,1
+2026-07,USPS,USPS-OIG,Insufficient Evidence,2
 2026-08,USPS,USPS-OIG,Insufficient Evidence,2
 2026-09,USPS,USPS-OIG,Insufficient Evidence,8
+2026-10,USPS,USPS-OIG,Insufficient Evidence,7
 2008-02,USPS,USPS-OIG,Legally Barred,1
 2010-03,USPS,USPS-OIG,Legally Barred,1
 2011-06,USPS,USPS-OIG,Legally Barred,2
@@ -62838,6 +62962,7 @@ ym,department,subagency,reason,declined
 2026-07,Veterans Affairs,Other Veterans Affairs,Insufficient Evidence,4
 2026-08,Veterans Affairs,Other Veterans Affairs,Insufficient Evidence,4
 2026-09,Veterans Affairs,Other Veterans Affairs,Insufficient Evidence,15
+2026-10,Veterans Affairs,Other Veterans Affairs,Insufficient Evidence,4
 1994-11,Veterans Affairs,Other Veterans Affairs,Legally Barred,3
 1998-03,Veterans Affairs,Other Veterans Affairs,Legally Barred,2
 1998-08,Veterans Affairs,Other Veterans Affairs,Legally Barred,1
@@ -63148,6 +63273,7 @@ ym,department,subagency,reason,declined
 2026-06,Veterans Affairs,Other Veterans Affairs,Matter Referred to Other Jurisdiction,1
 2026-08,Veterans Affairs,Other Veterans Affairs,Matter Referred to Other Jurisdiction,1
 2026-09,Veterans Affairs,Other Veterans Affairs,Matter Referred to Other Jurisdiction,2
+2026-10,Veterans Affairs,Other Veterans Affairs,Matter Referred to Other Jurisdiction,2
 1994-11,Veterans Affairs,Other Veterans Affairs,Non-Prosecution Agreement,1
 1994-12,Veterans Affairs,Other Veterans Affairs,Non-Prosecution Agreement,1
 1995-05,Veterans Affairs,Other Veterans Affairs,Non-Prosecution Agreement,2
@@ -63791,7 +63917,7 @@ ym,department,subagency,reason,declined
 2025-06,Veterans Affairs,Other Veterans Affairs,Prioritization of Federal Resources and Interests,3
 2025-07,Veterans Affairs,Other Veterans Affairs,Prioritization of Federal Resources and Interests,1
 2025-08,Veterans Affairs,Other Veterans Affairs,Prioritization of Federal Resources and Interests,1
-2025-09,Veterans Affairs,Other Veterans Affairs,Prioritization of Federal Resources and Interests,5
+2025-09,Veterans Affairs,Other Veterans Affairs,Prioritization of Federal Resources and Interests,4
 2025-10,Veterans Affairs,Other Veterans Affairs,Prioritization of Federal Resources and Interests,1
 2026-01,Veterans Affairs,Other Veterans Affairs,Prioritization of Federal Resources and Interests,3
 2026-02,Veterans Affairs,Other Veterans Affairs,Prioritization of Federal Resources and Interests,2
@@ -63800,3 +63926,4 @@ ym,department,subagency,reason,declined
 2026-05,Veterans Affairs,Other Veterans Affairs,Prioritization of Federal Resources and Interests,1
 2026-07,Veterans Affairs,Other Veterans Affairs,Prioritization of Federal Resources and Interests,1
 2026-09,Veterans Affairs,Other Veterans Affairs,Prioritization of Federal Resources and Interests,2
+2026-10,Veterans Affairs,Other Veterans Affairs,Prioritization of Federal Resources and Interests,1

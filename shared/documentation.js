@@ -34,8 +34,8 @@
      a silent prose edit impossible.
      PROSE_SHA covered `src` and never `v`, and GROUPS is empty, so for a while it
      covered no figure and no page copy at all.  */
-  var REVISED   = '2026-12-16';
-  var PROSE_SHA = 'd9acdd1b';   /* recomputed by that same check; there is no generator script */
+  var REVISED   = '2026-12-17';
+  var PROSE_SHA = '69c4aefd';   /* recomputed by that same check; there is no generator script */
   var COPY_SHA  = 'c0c5449e';   /* same check, over #doc-copy-html in reading-the-data.html */
 
   /* ── surfaces ─────────────────────────────────────────────────────────── */
@@ -81,12 +81,12 @@
                  'fiscal years 2009 to 2025, Table 5, "Civil Matters and Cases by Cause of Action", ' +
                  'each as of 30 September. Retrieved 3 and 28 September 2026.';
   var OURS_JUL = 'Measured on this site’s July 2026 data.';
-  var OURS_SEP = 'Measured on this site’s September 2026 data.';
+  var OURS_OCT = 'Measured on this site’s October 2026 data.';
 
   var QUOTED = {
     doj_3b_cases: { v: '63,954',  src: DOJ_FY25 },
     doj_3b_defs:  { v: '76,409',  src: DOJ_FY25 },
-    cl_fy_cases:  { v: '87,988', src: OURS_SEP },
+    cl_fy_cases:  { v: '88,042', src: OURS_OCT },
     decl_old_all: { v: '658,958', src: OURS_JUL },
     decl_old_fy:  { v: '25,855',  src: OURS_JUL },
     dev_lo:       { v: '2.9',     src: OURS_JUL },
@@ -97,11 +97,11 @@
     cl_mag_dc:    { v: '58,379',  src: OURS_JUL },
     doj_gap_lo:   { v: '3.5%',    src: DOJ_5YR },
     doj_gap_hi:   { v: '7.6%',    src: DOJ_5YR },
-    mag_excl:     { v: '23,449',    src: OURS_SEP },
-    mag_1325:     { v: '15,116',    src: OURS_SEP },
-    no_dc_n:      { v: '2,701,891', src: OURS_SEP },
-    no_dc_d:      { v: '4,487,400', src: OURS_SEP },
-    no_dc_pct:    { v: '60.2%',     src: OURS_SEP },
+    mag_excl:     { v: '23,426',    src: OURS_OCT },
+    mag_1325:     { v: '15,116',    src: OURS_OCT },
+    no_dc_n:      { v: '2,708,164', src: OURS_OCT },
+    no_dc_d:      { v: '4,499,724', src: OURS_OCT },
+    no_dc_pct:    { v: '60.2%',     src: OURS_OCT },
     /* the received-date entry, both halves quoted from ONE measurement: a rebuild
        moves a live denominator and not a quoted numerator, so they are never mixed */
     pend_imp_n:   { v: '225,697',   src: OURS_JUL },

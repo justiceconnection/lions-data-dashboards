@@ -19,7 +19,7 @@ analytics: the pages fetch static files from this repository and compute in the 
 | `civil.html` | **Civil matters and cases.** Split by the government's role - plaintiff, defendant or other - and by cause of action, with how cases ended. |
 | `agency.html` | **Cases by agency.** Criminal cases by the investigative agency that referred them; civil cases by the client agency represented. Two different mappings on one page, because the same agency code means different things on each side. |
 | `declinations.html` | **Criminal matters declined.** Counts and reasons, broken down by program category or by referring agency. |
-| `case-lookup/index.html` | **Case Look-Up.** Record-level search over **7,509,380** case records across **93** district codes, with CSV export. |
+| `case-lookup/index.html` | **Case Look-Up.** Record-level search over **7,595,810** case records across **93** district codes, with CSV export. |
 | `reading-the-data.html` | **Documentation.** Every figure on the site that can be read wrongly, and why. Read this before quoting a number. |
 
 The aggregate pages read the small pre-computed CSV summaries in `data/`. Case Look-Up
@@ -41,10 +41,10 @@ re-reports the same history more completely instead of adding rows to the previo
 
 | | |
 |---|---|
-| coverage | **1994-10 to 2026-07**, 382 months |
+| coverage | **1994-10 to 2026-10**, 385 months |
 | districts | 93 district codes |
-| case records in the search | 7,509,380 |
-| columns in the search | 36 |
+| case records in the search | 7,595,810 |
+| columns in the search | 37 |
 
 **On 93 against 94:** there are 94 United States Attorneys' offices, and the extract carries
 93 district codes. The difference has not been reconciled here and is not corrected for. The
@@ -87,7 +87,7 @@ safe in every combination.
 
 ### Which columns are EOUSA's, and which are ours
 
-Of the 36 columns in the case search, **eight are computed by this project and are not EOUSA
+Of the 37 columns in the case search, **eight are computed by this project and are not EOUSA
 fields**:
 
 | column | what it is |
@@ -109,7 +109,7 @@ inherits whatever the field it was computed from exposes, and it should be judge
 terms rather than on a disclosure determination it can never carry.
 
 **One caveat belongs here rather than in a footnote.** The `filed_date` column substitutes
-the *received* date where a record has no real filing date - about 1,853 rows of a single
+the *received* date where a record has no real filing date - about 1,783 rows of a single
 fiscal year of criminal results - and the interface does not yet distinguish the two. If the
 distinction matters to you, use `dc_filed_date`, which is never substituted.
 
@@ -211,5 +211,5 @@ The two `.parquet` files in `case-lookup/` are the record-level data and can be 
 directly by DuckDB, pandas, Polars or anything else that reads Parquet. They are split
 alphabetically **by district** - `cases_a_m` holds `AK` to `MT` and `cases_n_z` holds
 `NC-Eastern` to `WY` - and are meant to be read together as one table. Both carry the same
-36 columns, and both name the eight computed columns in their file-level metadata under the
+37 columns, and both name the eight computed columns in their file-level metadata under the
 key `derived_columns`.
