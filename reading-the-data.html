@@ -5,7 +5,7 @@
 <title>Data Documentation - LIONS Data</title>
 <link rel="icon" href="assets/JusticeConnection_Icon_Black.png" type="image/png">
 <link rel="stylesheet" href="shared/shared.css?v=20260924b">
-<link rel="stylesheet" href="styles/reading.css?v=20261002a">
+<link rel="stylesheet" href="styles/reading.css?v=20261217b">
 </head><body><div class="wrap">
 
 
@@ -64,6 +64,65 @@
         </div>
       </details>
 
+    </section>
+
+    <section class="doc-grpsec" data-g="g6">
+      <h2 class="doc-grp">How criminal cases end</h2>
+
+      <details class="doc-entry" id="e-out-terminated" data-surfaces="index agency">
+        <summary class="doc-esum">What "terminated" means</summary>
+        <div class="doc-ebody">
+          <p>A defendant is "terminated" when their part of a case in U.S. District Court reaches an outcome. The word comes from DOJ. It does not mean the prosecution failed. We sort outcomes into five groups:</p>
+          <ul>
+            <li><b>Guilty:</b> the defendant pleaded guilty or no contest, or was convicted. This is usually recorded once the person is sentenced, so people waiting for sentencing are often not counted yet.</li>
+            <li><b>Not guilty:</b> the defendant was acquitted.</li>
+            <li><b>Dismissed:</b> the charges were dropped or thrown out. This includes defendants moved into a pretrial diversion program, which DOJ’s annual report counts under “other.” It also includes defendants who died before their case ended.</li>
+            <li><b>Rule 20/21:</b> the case moved to another federal district.</li>
+            <li><b>Other:</b> anything else, such as charges that became part of another case.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="doc-entry" id="e-out-count" data-surfaces="index agency">
+        <summary class="doc-esum">How we count each defendant</summary>
+        <div class="doc-ebody">
+          <p>One case can have many defendants, and their cases can end in different ways and at different times. We count each defendant once per case, under their own latest U.S. District Court outcome and the date of that outcome.</p>
+          <p>For example, say three people are charged together. One pleads guilty and is sentenced in March 2023. The charges against the second are dismissed in June 2024. The third is still waiting for trial. We count one guilty defendant in March 2023 and one dismissed defendant in June 2024. The third is not counted until they have an outcome.</p>
+          <p>If a defendant has more than one outcome on the same day, we use the first that applies in this order: guilty, not guilty, dismissed, Rule 20/21, other.</p>
+        </div>
+      </details>
+
+      <!-- The four figures in this entry are a fixed record of the change, so they are text
+           and not read from the data file. -->
+      <details class="doc-entry" id="e-out-changed" data-surfaces="index agency">
+        <summary class="doc-esum">Why these figures changed in December 2026</summary>
+        <div class="doc-ebody">
+          <p>Until December 2026, we gave every defendant the latest outcome in their case. If one person's case ended in a guilty plea, everyone charged with them could be counted as guilty on that date, even if their own charges had been dismissed or had ended years earlier. We now use each person's own outcome.</p>
+          <p>For fiscal year 2025, this lowered defendants terminated on the Criminal Cases dashboard from 82,961 to 75,379 and the guilty share from 95.6% to 94.3%. On the Cases by Referring Agency dashboard, defendants terminated went from 81,559 to 74,032 and the guilty share from 95.9% to 94.7%. If you saved figures before this change, they will not match what you see now. The number of cases filed, cases terminated and defendants filed did not change.</p>
+        </div>
+      </details>
+
+      <details class="doc-entry" id="e-out-doj" data-surfaces="index agency">
+        <summary class="doc-esum">How our figures compare with DOJ's</summary>
+        <div class="doc-ebody">
+          <p>DOJ publishes its own count once a year.</p>
+          <div data-table="crim-terminated"></div>
+          <p>From fiscal year 1995 to 2025, our yearly total differs from DOJ's by about 4% on average, and it is usually higher. The gap is widest in fiscal years 2021 and 2022, at 15% and 11%. We do not know why. DOJ does not publish its full method, so our approach is our best reading of the data.</p>
+        </div>
+      </details>
+
+      <details class="doc-entry" id="e-out-limits" data-surfaces="index agency">
+        <summary class="doc-esum">What to keep in mind</summary>
+        <div class="doc-ebody">
+          <ul>
+            <li>Defendants whose only outcome was in another court, such as a magistrate court, are not counted as terminated. Neither are about 1,360 defendants whose outcome has no date, nearly all from fiscal years 1995 to 2001.</li>
+            <li>Outcomes marked "opened in error" are left out of the defendant counts, because they record an office mistake and not a result. Cases terminated still includes them.</li>
+            <li>Cases terminated uses the date of the case's latest outcome, while defendants terminated uses each person's own. Do not divide one by the other.</li>
+            <li>Small districts can swing sharply from one period to the next because they have few defendants.</li>
+            <li>Case Look-Up shows one outcome per case, so its totals will not match these dashboards.</li>
+          </ul>
+        </div>
+      </details>
     </section>
 
     <section class="doc-grpsec" data-g="g2">
@@ -330,7 +389,7 @@
 </div>
 
 <script src="shared/config.js?v=20261002a"></script>
-<script src="shared/documentation.js?v=20261217a"></script>
+<script src="shared/documentation.js?v=20261217d"></script>
 <script>
 
 (function () {

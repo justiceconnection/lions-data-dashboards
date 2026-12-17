@@ -36,7 +36,7 @@
      covered no figure and no page copy at all.  */
   var REVISED   = '2026-12-17';
   var PROSE_SHA = '69c4aefd';   /* recomputed by that same check; there is no generator script */
-  var COPY_SHA  = 'c0c5449e';   /* same check, over #doc-copy-html in reading-the-data.html */
+  var COPY_SHA  = '0f49a112';   /* same check, over #doc-copy-html in reading-the-data.html */
 
   /* ── surfaces ─────────────────────────────────────────────────────────── */
   var SURFACES = {
@@ -80,6 +80,10 @@
   var DOJ_T5_CITE = 'Seventeen editions of the United States Attorneys’ Annual Statistical Report, ' +
                  'fiscal years 2009 to 2025, Table 5, "Civil Matters and Cases by Cause of Action", ' +
                  'each as of 30 September. Retrieved 3 and 28 September 2026.';
+  var DOJ_T2A_CITE = 'Five editions of the United States Attorneys’ Annual Statistical Report, ' +
+                 'fiscal years 2021 to 2025, Table 2A, "Disposition of Criminal Cases and Defendants in ' +
+                 'United States District Court", printed pages 5 to 7, each for the fiscal year ended ' +
+                 '30 September. Retrieved 17 December 2026.';
   var OURS_JUL = 'Measured on this site’s July 2026 data.';
   var OURS_OCT = 'Measured on this site’s October 2026 data.';
 
@@ -251,6 +255,27 @@
         f += num(r, 'cases_filed'); t += num(r, 'cases_terminated');
       });
       out.push({ fy: +y, ourF: f, dojF: DOJ_T4[y][0], ourT: t, dojT: DOJ_T4[y][1] });
+    });
+    return out.length ? out : null;
+  }
+
+  /* ── the five-year terminated-defendant table, ours live from the cube's total row.
+        DOJ's side is Table 2A: [defendants terminated, of them guilty]. Its total is the sum
+        of the five outcome columns, because the table prints no total. ── */
+  var DOJ_T2A = { 2021: [56353, 51966], 2022: [62462, 57506], 2023: [66966, 61925],
+                  2024: [64851, 60545], 2025: [73693, 69240] };
+  function crimTerminatedTable() {
+    if (!has('lions_cube')) return null;
+    var out = [];
+    Object.keys(DOJ_T2A).sort().forEach(function (y) {
+      var w = fyWin(+y);
+      if (w[1] > edge('lions_cube')) return;                 /* never show a year the data has not reached */
+      var t = 0, g = 0;
+      rows('lions_cube').forEach(function (r) {
+        if (r.grp !== 'ALL' || r.subcat !== 'ALL' || r.occ !== 'all' || !inWin(r.ym, w)) return;
+        t += num(r, 'defendants_terminated'); g += num(r, 'guilty');
+      });
+      if (t) out.push({ fy: +y, ourT: t, dojT: DOJ_T2A[y][0], ourG: g / t, dojG: DOJ_T2A[y][1] / DOJ_T2A[y][0] });
     });
     return out.length ? out : null;
   }
@@ -476,6 +501,16 @@
             '<td class="n">' + fmt(r.dojT) + '</td><td class="n">' + word(r.ourT / r.dojT) + '</td></tr>';
         }).join('') + '</tbody></table>';
     }
+    if (kind === 'crim-terminated') {
+      var ct = crimTerminatedTable(); if (!ct) return '';
+      return '<table class="doc-tbl"><caption>Criminal defendants terminated, this site against DOJ’s published table, all districts and all categories</caption>' +
+        '<thead><tr><th scope="col">Fiscal year</th><th scope="col">Terminated here</th><th scope="col">Terminated, DOJ</th>' +
+        '<th scope="col">Share guilty here</th><th scope="col">Share guilty, DOJ</th></tr></thead><tbody>' +
+        ct.map(function (r) {
+          return '<tr><td>' + r.fy + '</td><td class="n">' + fmt(r.ourT) + '</td><td class="n">' + fmt(r.dojT) + '</td>' +
+            '<td class="n">' + pct(r.ourG) + '</td><td class="n">' + pct(r.dojG) + '</td></tr>';
+        }).join('') + '</tbody></table>';
+    }
     if (kind === 'pending-cases' || kind === 'pending-matters') {
       var want = kind === 'pending-cases' ? 'Cases pending' : 'Matters pending';
       var PR = (pendingRows() || []).filter(function (r) { return r[0] === want; });
@@ -509,6 +544,7 @@
   var ENTRY_CUBES = {
     'e-dc-only':            ['lions_cube'],
     'e-filed-two':          ['lions_cube'],
+    'e-out-doj':            ['lions_cube'],
     'e-doj-3b':             ['lions_cube'],
     'e-doj-t4':             ['civil_cube'],
     'e-doj-t5-cases':       ['civil_pending_cube'],
@@ -541,6 +577,7 @@
   /* ── THE ANCHOR CONTRACT. */
   var ENTRY_IDS = [
     'e-dc-only', 'e-filed-two', 'e-matter-case', 'e-usao-only',
+    'e-out-terminated', 'e-out-count', 'e-out-changed', 'e-out-doj', 'e-out-limits',
     'e-doj-identity',
     'e-doj-3b', 'e-doj-t4', 'e-doj-t5-cases', 'e-pending-entry-date', 'e-two-crim',
     'e-provisional', 'e-not-final', 'e-revision',

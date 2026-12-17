@@ -125,7 +125,7 @@ the documentation page explains each case.
 
 **2. Criminal program categories overlap, so never add them up.** A single case can carry
 several program codes. Each summary file carries an explicit total row, and that row **is**
-the total. Summing the categories double-counts - by between 6% and 24% depending on the
+the total. Summing the categories double-counts - by between about 1% and 27% depending on the
 window, the metric and whether you sum the umbrellas or the specific codes. The same is true
 of criminal referring agencies. Civil causes of action and declination reasons do partition
 exactly, and the documentation page says which axis behaves which way.

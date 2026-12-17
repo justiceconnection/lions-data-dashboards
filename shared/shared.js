@@ -602,7 +602,7 @@ function mountDocMarkers(surface,root,labelToKey,base){
   function periodGrain(M, idxs, grain) {
     var B = grainBuckets(M.spine, idxs, grain), vals, i;
     if (M.kind === 'rate') {
-      /* THE RATIO RULE, and this is the whole of it: sum the NUMERATOR and the DENOMINATOR inside the bucket and divide ONCE. Never the mean of the monthly percentages. Measured on the shipped district cube: VT guilty disposition %, Q4 2022, is 78.79% done this way against 87.04% done as the mean of its three monthly rates - 10.47% relative, 8.25 percentage points. At month grain the two coincide exactly, which is why the error is invisible until the grain changes. */
+      /* THE RATIO RULE, and this is the whole of it: sum the NUMERATOR and the DENOMINATOR inside the bucket and divide ONCE. Never the mean of the monthly percentages. Measured on the shipped district cube: VT guilty disposition %, Q4 2022, is 88.46% done this way against 93.33% done as the mean of its three monthly rates - 5.51% relative, 4.87 percentage points. At month grain the two coincide exactly, which is why the error is invisible until the grain changes. */
       var num = bucketVals(M.rate.num, B), den = bucketVals(M.rate.den, B);
       vals = num.map(function (n, j) { return (den[j] > 0) ? 100 * n / den[j] : null; });
     } else if (M.kind === 'stock') {

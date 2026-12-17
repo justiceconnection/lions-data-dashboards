@@ -503,10 +503,10 @@ function renderChart2(){
 /* ── CHART 3: OUTCOMES OTHER THAN GUILTY ──────────────────────────────────────────
    The four non-guilty dispositions, stacked, each as a share of the SELECTION'S OWN
    defendants_terminated - never the ALL row and never chart 2's denominator, so the four
-   plus Guilty always make 100. Guilty itself is not drawn: it is about 95% of every period
+   plus Guilty always make 100. Guilty itself is not drawn: it is 85% to 94% of every complete fiscal year
    and would flatten the other four into a few pixels. The subhead says the rest of each
    period is Guilty, and Guilty's range share stays in the aria-label and in the table.
-   The dispositions count DEFENDANTS, each under the outcome recorded for their case.
+   The dispositions count DEFENDANTS, each under their own latest District Court outcome and its date.
    Row selection is aggregateRaw()'s: "All categories" reads the cube's total row, which
    exists only at occ='all', so that branch does not test occ, on purpose.
    Ratio-of-sums: every numerator and the denominator are bucketed first, then divided
@@ -583,8 +583,10 @@ function updateChartAccessibility(){
   const seriesByText=state.seriesBy==='category'?'program category':'district';
   // The provisional treatment must not be vision-only. Only appended when the visible
   // range actually reaches the zone (spec §4: To set before the window -> no marker).
-  const nA=PV.n(state.metric,PVOPT), aCut=PV.cutIndex(SPINE,nA);
-  const provA=visIdx().some(i=>i>aCut)?(' '+PV.noteText(nA,PV.dir(state.metric))):'';
+  // Every plotted metric counts, as in the key under the chart, so the two cannot disagree.
+  const plottedA=[state.metric,...(state.ax2by==='metric'?state.ax2sel:[])];
+  const nA=PV.nMax(plottedA,PVOPT), aCut=PV.cutIndex(SPINE,nA);
+  const provA=visIdx().some(i=>i>aCut)?(' '+PV.noteText(nA,PV.dirAll(plottedA))):'';
   const nA2=PV.n('cases_filed',PVOPT), aCut2=PV.cutIndex(SPINE,nA2);
   const provA2=visIdx().some(i=>i>aCut2)?(' '+PV.noteText(nA2,'mix')):'';
   chartEl.setAttribute('aria-label',

@@ -105,9 +105,12 @@
    * month-ends move by a handful of matters from one vintage to the next, only the newest
    * month is still settling, and it moves UP as late entries arrive. Left to the family it
    * would take civ_stock's six months and "will fall", marking five settled months and
-   * stating the wrong direction. */
+   * stating the wrong direction.
+   * dismissed_pct is a SHARE: late reports add to its denominator as well as its numerator,
+   * so a recent month can fall as it settles. It keeps the outflow window and says "may
+   * change". */
   var WINDOW_BY_METRIC = { matters_pending: 1 };
-  var DIR_BY_METRIC = { matters_pending: 'mayrise' };
+  var DIR_BY_METRIC = { matters_pending: 'mayrise', dismissed_pct: 'maychange' };
 
   /* n(metric, {civil}) -> window length in months */
   function n(metric, opts) {
@@ -121,15 +124,16 @@
   function nMax(metrics, opts) {
     var m = 0; (metrics || []).forEach(function (k) { m = Math.max(m, n(k, opts)); }); return m || WINDOWS.crim_out;
   }
-  /* 'up' = will rise, 'down' = will fall, 'mayrise' = may rise (a metric's own direction,
-     from DIR_BY_METRIC). Share/mix charts pass 'mix' explicitly. */
+  /* 'up' = will rise, 'down' = will fall, 'mayrise' = may rise, 'maychange' = may change
+     (the last two a metric's own direction, from DIR_BY_METRIC). Share/mix charts pass 'mix' explicitly. */
   function dir(metric) {
     if (DIR_BY_METRIC[metric]) return DIR_BY_METRIC[metric];
     return family(metric) === 'stock' ? 'down' : 'up';
   }
   /* Direction for a set of plotted metrics: 'down' only when every one of them will fall,
      because that is the only case where the whole zone reads "will fall", and 'mayrise'
-     only when every one of them may rise. 'mixed' when a metric that may rise shares the
+     only when every one of them may rise. 'maychange' whenever any one of them may
+     change, because that is the only statement true of every series then. 'mixed' when a metric that may rise shares the
      chart with one that will fall and with nothing that will rise: neither direction is
      true of the whole zone. Every other combination reads "will rise", as it always has. */
   function dirAll(metrics) {
@@ -139,6 +143,7 @@
     var all = function (d) { return ds.every(function (x) { return x === d; }); };
     if (all('down')) return 'down';
     if (all('mayrise')) return 'mayrise';
+    if (ds.indexOf('maychange') >= 0) return 'maychange';
     if (ds.indexOf('up') < 0 && ds.indexOf('mayrise') >= 0 && ds.indexOf('down') >= 0) return 'mixed';
     return 'up';
   }
@@ -441,15 +446,16 @@
    *             categories mature at very different rates - it does not simply
    *             make the edge lower)
    *    | 'mayrise' (a stock counted as recorded: late entries can only add to it)
+   *    | 'maychange' (a share that can settle either way)
    *    | 'mixed' (a chart carrying metrics whose directions disagree).
-   * The two newer phrases read in the singular on a one-month window; the three older
+   * The three newer phrases read in the singular on a one-month window; the three older
    * ones are never given a window that short.
    */
   function phrase(nMonths, d) {
     var recent = nMonths === 1 ? 'the most recent month is still being reported'
                                : 'the most recent ' + nMonths + ' months are still being reported';
     if (d === 'mayrise') return recent + (nMonths === 1 ? '; this figure may rise' : '; these figures may rise');
-    if (d === 'mixed') return recent + (nMonths === 1 ? '; this figure may change' : '; these figures may change');
+    if (d === 'mixed' || d === 'maychange') return recent + (nMonths === 1 ? '; this figure may change' : '; these figures may change');
     if (d === 'down') return 'the most recent ' + nMonths + ' months are still being reported; these figures are overstated and will fall';
     if (d === 'mix')  return 'the most recent ' + nMonths + ' months are still being reported; the mix is distorted, not just low';
     return 'the most recent ' + nMonths + ' months are still being reported; these figures will rise';
